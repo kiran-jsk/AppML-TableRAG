@@ -1,0 +1,1 @@
+{"table_name": "wisconsin_public_radio_1", "column_list": [["location", "VARCHAR(255)", "sample values:['Madison', 'Eau Claire', 'Sister Bay']"], ["frequency", "VARCHAR(255)", "sample values:['88.9 FM', '88.5 FM', '89.3 FM']"], ["call_sign", "VARCHAR(255)", "sample values:['WERN', 'WLSU', 'WHWA']"]]}

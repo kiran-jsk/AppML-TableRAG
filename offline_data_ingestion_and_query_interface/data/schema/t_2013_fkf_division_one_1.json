@@ -1,0 +1,1 @@
+{"table_name": "t_2013_fkf_division_one_1", "column_list": [["club", "VARCHAR(255)", "sample values:['FC West Ham United', 'Admiral', 'Administration Police']"], ["home_stadium", "VARCHAR(255)", "sample values:['APTC Ground', 'Hope Centre', 'Refinery Grounds']"], ["town_city", "VARCHAR(255)", "sample values:['Nairobi', 'Unknown', 'Ruiru']"]]}

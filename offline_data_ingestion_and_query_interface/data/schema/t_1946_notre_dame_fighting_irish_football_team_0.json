@@ -1,0 +1,1 @@
+{"table_name": "t_1946_notre_dame_fighting_irish_football_team_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Jim Martin', 'George Connor', 'Emil Red Sitko']"], ["position", "VARCHAR(255)", "sample values:['End', 'Tackle/Guard', 'End/Tackle']"], ["year_inducted", "INT", "sample values:['1977', '1995', '1984']"]]}

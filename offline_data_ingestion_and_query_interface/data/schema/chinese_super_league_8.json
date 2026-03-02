@@ -1,0 +1,1 @@
+{"table_name": "chinese_super_league_8", "column_list": [["year", "INT", "sample values:['2015', '2016', '2017']"], ["top_scorer", "VARCHAR(255)", "sample values:['Wu Lei', 'Yu Hanchao', 'Wang Yongpo']"], ["club", "VARCHAR(255)", "sample values:['Liaoning FC', 'Shanghai SIPG', 'Shanghai East Asia']"], ["goals", "INT", "sample values:['27', '20', '10']"]]}

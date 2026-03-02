@@ -1,0 +1,1 @@
+{"table_name": "list_of_sovereign_st_9a20fc93", "column_list": [["name", "VARCHAR(255)", "sample values:['Brazil', 'Paraguay', 'Chile']"], ["currency", "VARCHAR(255)", "sample values:['Colombian peso', 'Surinamese dollar', 'Brazilian real']"], ["gdp_ppp_per_capita_2008_est", "VARCHAR(255)", "sample values:['7,500', '14,900', '8,900']"]]}

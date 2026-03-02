@@ -1,0 +1,1 @@
+{"table_name": "list_of_baja_california_cities_0", "column_list": [["rank", "INT", "sample values:['3', '4', '17']"], ["city", "VARCHAR(255)", "sample values:['Santa Isabel', 'Lomas de Santa Anita', 'Rosarito']"], ["municipality", "VARCHAR(255)", "sample values:['Tijuana', 'Tecate', 'Mexicali']"], ["population", "VARCHAR(255)", "sample values:['26,860', '7,055', '5,835']"]]}

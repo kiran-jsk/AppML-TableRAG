@@ -1,0 +1,1 @@
+{"table_name": "list_of_aircraft_of_world_war_ii_25", "column_list": [["name_of_aircraft", "VARCHAR(255)", "sample values:['Blackburn Firebrand', 'Boeing XB-44 Superfortress', 'Avia B-158']"], ["year_first_flight", "INT", "sample values:['1944', '1938', '1937']"], ["country_of_origin", "VARCHAR(255)", "sample values:['Lithuania', 'US', 'UK']"]]}

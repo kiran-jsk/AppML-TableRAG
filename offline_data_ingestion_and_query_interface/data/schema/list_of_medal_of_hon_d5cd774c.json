@@ -1,0 +1,1 @@
+{"table_name": "list_of_medal_of_hon_d5cd774c", "column_list": [["name", "VARCHAR(255)", "sample values:['Edward John McClernand', 'Ernest Albert Garlington', 'William Preble Hall']"], ["class_year", "INT", "sample values:['1872', '1884', '1880']"], ["notability", "VARCHAR(255)", "sample values:['no sample values available']"]]}

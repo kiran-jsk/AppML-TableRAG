@@ -1,0 +1,1 @@
+{"table_name": "celia_kaye_1", "column_list": [["year", "INT", "sample values:['1972', '1978', '1965']"], ["film", "VARCHAR(255)", "sample values:['The Final Comedown', 'Island of the Blue Dolphins', 'Conan the Barbarian']"], ["role", "VARCHAR(255)", "sample values:['Rene Freeman', 'Sally Brighton', 'Daphne']"]]}

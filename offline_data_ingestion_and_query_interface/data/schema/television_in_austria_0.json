@@ -1,0 +1,1 @@
+{"table_name": "television_in_austria_0", "column_list": [["position", "INT", "sample values:['10', '6', '9']"], ["channel", "VARCHAR(255)", "sample values:['RTL', 'ZDF', 'ORF eins']"], ["group", "VARCHAR(255)", "sample values:['ORF', 'ARD', 'ZDF']"], ["share_of_total_viewing", "FLOAT", "sample values:['20.6', '4.7', '3.9']"]]}

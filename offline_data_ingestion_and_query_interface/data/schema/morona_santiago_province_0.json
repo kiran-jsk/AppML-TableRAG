@@ -1,0 +1,1 @@
+{"table_name": "morona_santiago_province_0", "column_list": [["canton", "VARCHAR(255)", "sample values:['Limón Indanza', 'Taisha', 'Palora']"], ["pop", "VARCHAR(255)", "sample values:['10,192', '15,288', '13,078']"], ["area_km", "VARCHAR(255)", "sample values:['1,371', '893', '5,095']"], ["seat_capital", "VARCHAR(255)", "sample values:['Logroño', 'Gualaquiza', 'Taisha']"]]}

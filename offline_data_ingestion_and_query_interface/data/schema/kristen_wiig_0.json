@@ -1,0 +1,1 @@
+{"table_name": "kristen_wiig_0", "column_list": [["year", "INT", "sample values:['2003', '2010', '2007']"], ["title", "VARCHAR(255)", "sample values:['Melvin Goes to Dinner', 'Extract', 'Knocked Up']"], ["role", "VARCHAR(255)", "sample values:['Pudgy Beaver Mom', 'Vicki St. Elmo', 'Jill']"]]}

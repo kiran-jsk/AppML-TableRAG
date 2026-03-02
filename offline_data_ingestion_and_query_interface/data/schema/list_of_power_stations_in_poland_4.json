@@ -1,0 +1,1 @@
+{"table_name": "list_of_power_stations_in_poland_4", "column_list": [["name", "VARCHAR(255)", "sample values:['Cisowo Wind Farm', 'Barzowice Wind Farm', 'Tymień Wind Farm']"], ["location", "VARCHAR(255)", "sample values:['Tymień', 'Lisewo', 'Zagórze']"], ["capacity_mwe", "FLOAT", "sample values:['48.0', '52.5', '30.6']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "ncaa_bowling_championship_1", "column_list": [["unnamed_0", "VARCHAR(255)", "sample values:['North Carolina A & T', 'Sam Houston State', 'Maryland Eastern Shore']"], ["div", "VARCHAR(255)", "sample values:['I', 'II', 'III']"], ["conf", "VARCHAR(255)", "sample values:['AMCC', 'CIBC', 'Southland']"], ["app", "INT", "sample values:['8', '16', '6']"]]}

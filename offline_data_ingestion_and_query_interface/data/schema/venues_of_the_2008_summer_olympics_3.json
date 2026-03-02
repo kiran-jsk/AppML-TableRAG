@@ -1,0 +1,1 @@
+{"table_name": "venues_of_the_2008_summer_olympics_3", "column_list": [["venue", "VARCHAR(255)", "sample values:['Workers Stadium', 'Capital Indoor Stadium', 'Olympic Sports Centre']"], ["sports", "VARCHAR(255)", "sample values:['Cycling ( Mountain Bike )', 'Softball', 'Handball']"], ["capacity", "VARCHAR(255)", "sample values:['70,161', '18,000', '7,000']"]]}

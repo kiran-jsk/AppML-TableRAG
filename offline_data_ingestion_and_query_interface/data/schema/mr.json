@@ -1,0 +1,1 @@
+{"table_name": "mr", "column_list": [["year", "INT", "sample values:['2004', '1996', '2010']"], ["player", "VARCHAR(255)", "sample values:['Riley Grabau', 'Reggie Jackson', 'Nick Fazekas']"], ["high_school", "VARCHAR(255)", "sample values:['Arapahoe', 'Lewis-Palmer', 'Ralston Valley']"], ["college", "VARCHAR(255)", "sample values:['Colorado', 'Mercer', 'Gonzaga']"]]}

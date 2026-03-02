@@ -1,0 +1,1 @@
+{"table_name": "heptathlon_1", "column_list": [["year", "INT", "sample values:['1998', '1997', '1983']"], ["score", "INT", "sample values:['6935', '6788', '7291']"], ["athlete", "VARCHAR(255)", "sample values:['Denise Lewis ( GBR )', 'Eunice Barber ( FRA )', 'Ramona Neubert ( GDR )']"], ["location", "VARCHAR(255)", "sample values:['Moscow', 'Halle', 'Houston']"]]}

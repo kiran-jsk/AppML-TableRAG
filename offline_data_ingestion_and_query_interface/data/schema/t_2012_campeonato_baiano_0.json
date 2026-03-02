@@ -1,0 +1,1 @@
+{"table_name": "t_2012_campeonato_baiano_0", "column_list": [["club", "VARCHAR(255)", "sample values:['Feirense', 'Atlético de Alagoinhas', 'Bahia']"], ["home_city", "VARCHAR(255)", "sample values:['Itabuna', 'Feira de Santana', 'Juazeiro']"], ["t_2011_result", "VARCHAR(255)", "sample values:['1st', '9th', '10th']"]]}

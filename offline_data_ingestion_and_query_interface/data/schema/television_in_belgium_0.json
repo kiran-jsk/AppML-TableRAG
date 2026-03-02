@@ -1,0 +1,1 @@
+{"table_name": "television_in_belgium_0", "column_list": [["rank", "INT", "sample values:['7', '9', '1']"], ["channel", "VARCHAR(255)", "sample values:['TF1', 'Plug RTL', 'La Une']"], ["group", "VARCHAR(255)", "sample values:['RTL Group', 'AB Groupe', 'MTV Networks Europe']"], ["share_of_total_viewing", "VARCHAR(255)", "sample values:['5.2%', '4.3%', '7.3%']"]]}

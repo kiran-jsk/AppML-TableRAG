@@ -1,0 +1,1 @@
+{"table_name": "hynden_walch_2", "column_list": [["year", "INT", "sample values:['2013', '2015', '2016']"], ["title", "VARCHAR(255)", "sample values:['Marvel Ultimate Alliance 3 : The Black Order', 'The Lego Movie Videogame', 'Lego Dimensions']"], ["voice_role", "VARCHAR(255)", "sample values:['Alice', 'Princess Bubblegum', \"M'ggie , Ch't , Rose Maiden\"]"]]}

@@ -1,0 +1,1 @@
+{"table_name": "bharat_chawda_0", "column_list": [["year", "VARCHAR(255)", "sample values:['2013', '2009-11', '2012']"], ["title", "VARCHAR(255)", "sample values:['Humsafars', 'Aur Pyaar Ho Gaya', 'Bandini']"], ["role", "VARCHAR(255)", "sample values:['Muksaare', 'Delhi Dragons', 'ACP Rathore']"], ["channel", "VARCHAR(255)", "sample values:['Zee TV', 'Sahara One', 'STAR One']"]]}

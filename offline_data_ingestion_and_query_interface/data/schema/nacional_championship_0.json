@@ -1,0 +1,1 @@
+{"table_name": "nacional_championship_0", "column_list": [["year", "INT", "sample values:['1968', '1967', '1978']"], ["champion", "VARCHAR(255)", "sample values:['San Lorenzo', 'Boca Juniors', 'Ferro Carril Oeste']"], ["runner_up", "VARCHAR(255)", "sample values:['Racing ( C )', 'Independiente', 'Vélez Sársfield']"]]}

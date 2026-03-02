@@ -1,0 +1,1 @@
+{"table_name": "t_1954_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Pitcher', 'Catcher', 'Second baseman']"], ["name", "VARCHAR(255)", "sample values:['Tom Yewcic', 'Warren Goodrich', 'Paul Ebert']"], ["school", "VARCHAR(255)", "sample values:['North Carolina State', \"St. John 's\", 'Missouri']"]]}

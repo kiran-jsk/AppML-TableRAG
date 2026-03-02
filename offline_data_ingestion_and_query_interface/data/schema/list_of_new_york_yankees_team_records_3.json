@@ -1,0 +1,1 @@
+{"table_name": "list_of_new_york_yankees_team_records_3", "column_list": [["statistic", "VARCHAR(255)", "sample values:['Shutouts', 'Wins', 'Hits allowed']"], ["player", "VARCHAR(255)", "sample values:['Jack Powell', 'Paul Quantrill', 'Ron Guidry']"], ["record", "VARCHAR(255)", "sample values:['48', '51', '248']"], ["season", "INT", "sample values:['1904', '1943', '2004']"]]}

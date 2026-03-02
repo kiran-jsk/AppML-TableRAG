@@ -1,0 +1,1 @@
+{"table_name": "list_of_a_league_honours_1", "column_list": [["grand_final", "INT", "sample values:['2019', '2015', '2006']"], ["champions", "VARCHAR(255)", "sample values:['Melbourne Victory ( 4 )', 'Sydney FC ( 4 )', 'Brisbane Roar ( 3 )']"], ["runners_up", "VARCHAR(255)", "sample values:['Newcastle Jets', 'Perth Glory', 'Adelaide United']"]]}

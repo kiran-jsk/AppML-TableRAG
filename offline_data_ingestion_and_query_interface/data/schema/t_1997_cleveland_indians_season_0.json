@@ -1,0 +1,1 @@
+{"table_name": "t_1997_cleveland_indians_season_0", "column_list": [["position", "VARCHAR(255)", "sample values:['2B', 'SS', 'LF']"], ["name", "VARCHAR(255)", "sample values:['Omar Vizquel', 'Marquis Grissom', 'Jim Thome']"], ["of_starts", "INT", "sample values:['109', '152', '151']"]]}

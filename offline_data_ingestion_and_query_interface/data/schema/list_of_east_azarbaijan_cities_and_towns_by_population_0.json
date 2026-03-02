@@ -1,0 +1,1 @@
+{"table_name": "list_of_east_azarbaijan_cities_and_towns_by_population_0", "column_list": [["rank", "INT", "sample values:['10', '2', '14']"], ["city", "VARCHAR(255)", "sample values:['Sardrud', 'Malekan', 'Mianeh']"], ["county", "VARCHAR(255)", "sample values:['Osku', 'Tabriz', 'Shabestar']"], ["t_2006_census", "VARCHAR(255)", "sample values:['36,475', '85,782', '18,418']"]]}

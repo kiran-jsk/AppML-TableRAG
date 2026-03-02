@@ -1,0 +1,1 @@
+{"table_name": "t_400_metres_hurdles_0", "column_list": [["year", "INT", "sample values:['1974', '1972', '1976']"], ["time", "FLOAT", "sample values:['47.53', '47.82', '47.86']"], ["athlete", "VARCHAR(255)", "sample values:['Harald Schmid ( FRG )', 'John Akii-Bua ( UGA )', 'Ralph Mann ( USA )']"], ["location", "VARCHAR(255)", "sample values:['Seoul', 'Milan', 'Helsinki']"]]}

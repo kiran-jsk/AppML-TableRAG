@@ -1,0 +1,1 @@
+{"table_name": "serie_a_1", "column_list": [["club", "VARCHAR(255)", "sample values:['Napoli', 'Genoa', 'Milan']"], ["winners", "INT", "sample values:['9', '1', '18']"], ["runners_up", "VARCHAR(255)", "sample values:['21', '7', '14']"], ["championship_seasons", "VARCHAR(255)", "sample values:['1913-14', '1955-56 , 1968-69', '1941-42 , 1982-83 , 2000-01']"]]}

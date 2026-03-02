@@ -1,0 +1,1 @@
+{"table_name": "list_of_awards_and_nominations_received_by_alka_yagnik_10", "column_list": [["year", "INT", "sample values:['2002', '1998', '1997']"], ["song", "VARCHAR(255)", "sample values:['Hum Hain Rahi Pyar Ke', 'Jaane Kyon', 'Aisi Deewangi']"], ["film", "VARCHAR(255)", "sample values:['Khalnayak', 'Vijaypath', 'Deewana']"]]}

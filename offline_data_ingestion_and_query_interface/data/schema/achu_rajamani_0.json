@@ -1,0 +1,1 @@
+{"table_name": "achu_rajamani_0", "column_list": [["year", "INT", "sample values:['2008', '2013', '2004']"], ["title", "VARCHAR(255)", "sample values:['Dynamite', 'Om 3D', 'Pandavulu Pandavulu Thummeda']"], ["language", "VARCHAR(255)", "sample values:['Tamil', 'Malayalam', 'Telugu']"]]}

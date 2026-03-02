@@ -1,0 +1,1 @@
+{"table_name": "qdos_entertainment_0", "column_list": [["venue", "VARCHAR(255)", "sample values:['Cliffs Pavilion', 'G Live', 'White Rock Theatre']"], ["location", "VARCHAR(255)", "sample values:['Swindon', 'Watford', 'Hastings']"], ["contract_start_year", "INT", "sample values:['2009', '2006', '2014']"], ["seated_capacity", "INT", "sample values:['1082', '1076', '600']"]]}

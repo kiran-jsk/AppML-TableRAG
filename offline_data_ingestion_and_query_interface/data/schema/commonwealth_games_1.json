@@ -1,0 +1,1 @@
+{"table_name": "commonwealth_games_1", "column_list": [["sport", "VARCHAR(255)", "sample values:['Archery', 'Badminton', 'Judo']"], ["type", "VARCHAR(255)", "sample values:['Core', 'Optional']"], ["years", "VARCHAR(255)", "sample values:['1990 , 2002 , 2014', '1982 , 2010', '1998 , 2022']"]]}

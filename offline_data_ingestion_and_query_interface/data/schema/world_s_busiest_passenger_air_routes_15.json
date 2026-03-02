@@ -1,0 +1,1 @@
+{"table_name": "world_s_busiest_passenger_air_routes_15", "column_list": [["rank", "INT", "sample values:['4', '2', '1']"], ["airport_1", "VARCHAR(255)", "sample values:['Bogotá', 'Medellín']"], ["airport_2", "VARCHAR(255)", "sample values:['Quito', 'Madrid', 'Miami']"], ["passengers_2017", "VARCHAR(255)", "sample values:['698,916', '533,444', '333,481']"]]}

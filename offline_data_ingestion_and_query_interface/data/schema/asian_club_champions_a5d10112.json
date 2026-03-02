@@ -1,0 +1,1 @@
+{"table_name": "asian_club_champions_a5d10112", "column_list": [["team", "VARCHAR(255)", "sample values:['Al-Hilal', 'Al-Ain', 'Maccabi Tel Aviv']"], ["no", "INT", "sample values:['5', '4', '10']"], ["years", "VARCHAR(255)", "sample values:['1988-89 , 2011 , 2018 , 2019', '2001-02 , 2013 , 2014 , 2016', '2013 , 2015 , 2019']"]]}

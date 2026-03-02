@@ -1,0 +1,1 @@
+{"table_name": "list_of_shopping_malls_in_the_philippines_1", "column_list": [["name", "VARCHAR(255)", "sample values:['CityMall Sorsogon', 'Central Plaza Mall', 'Gregorian Mall']"], ["city_municipality", "VARCHAR(255)", "sample values:['Sorsogon City', 'Pili', 'Masbate City']"], ["province", "VARCHAR(255)", "sample values:['Masbate', 'Camarines Norte', 'Camarines Sur']"]]}

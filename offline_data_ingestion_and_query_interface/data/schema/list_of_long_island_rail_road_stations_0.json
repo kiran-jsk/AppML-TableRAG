@@ -1,0 +1,1 @@
+{"table_name": "list_of_long_island_rail_road_stations_0", "column_list": [["line", "VARCHAR(255)", "sample values:['Montauk Branch', 'City Terminal Zone', 'Belmont Park Branch']"], ["stations", "INT", "sample values:['9', '1', '16']"], ["termini", "VARCHAR(255)", "sample values:['Bay Shore Montauk', 'Locust Manor Far Rockaway', 'Rockville Centre Babylon']"]]}

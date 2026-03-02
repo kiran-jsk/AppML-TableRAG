@@ -1,0 +1,1 @@
+{"table_name": "paul_bettany_0", "column_list": [["year", "INT", "sample values:['1999', '2004', '2001']"], ["film", "VARCHAR(255)", "sample values:['Inkheart', 'Master and Commander : The Far Side of the World', 'Iron Man']"], ["role", "VARCHAR(255)", "sample values:['Jimmy', 'Nicholas', 'Rickie']"]]}

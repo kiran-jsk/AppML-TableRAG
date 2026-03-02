@@ -1,0 +1,1 @@
+{"table_name": "kvvv_ld_0", "column_list": [["channel", "FLOAT", "sample values:['15.2', '15.6', '15.3']"], ["label", "VARCHAR(255)", "sample values:['amen', 'KVVV 15', 'WORD']"], ["format", "VARCHAR(255)", "sample values:['480i']"], ["programming", "VARCHAR(255)", "sample values:['Amen Network', 'SVT', 'The Word Network']"]]}

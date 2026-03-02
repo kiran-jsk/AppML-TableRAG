@@ -1,0 +1,1 @@
+{"table_name": "sefton_rufc_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Stephen Moffatt', 'Matthew Thomas', 'Jamie Cuthbertson']"], ["position", "VARCHAR(255)", "sample values:['Hooker', 'Flanker', 'Scrum-half']"], ["nationality", "VARCHAR(255)", "sample values:['WAL', 'ENG', 'IRE']"], ["team", "VARCHAR(255)", "sample values:['1XV']"]]}

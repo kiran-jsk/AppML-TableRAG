@@ -1,0 +1,1 @@
+{"table_name": "turks_in_the_arab_world_0", "column_list": [["country", "VARCHAR(255)", "sample values:['Libya', 'Syria', 'Jordan']"], ["current_est", "VARCHAR(255)", "sample values:['150,000', 'est . 500,000 -2,000,000', '10,000']"], ["further_information", "VARCHAR(255)", "sample values:['Turks in Palestine', 'Turks in Jordan', 'Turks in Egypt']"]]}

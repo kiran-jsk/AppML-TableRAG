@@ -1,0 +1,1 @@
+{"table_name": "list_of_german_dishes_7", "column_list": [["name", "VARCHAR(255)", "sample values:['Fischmilch [ de ]', 'Harzer', 'Schorle']"], ["type", "VARCHAR(255)", "sample values:['Snack', 'Dip', 'Main course']"], ["description", "VARCHAR(255)", "sample values:['no sample values available']"]]}

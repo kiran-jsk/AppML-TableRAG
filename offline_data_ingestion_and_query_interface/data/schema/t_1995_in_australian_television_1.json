@@ -1,0 +1,1 @@
+{"table_name": "t_1995_in_australian_television_1", "column_list": [["program", "VARCHAR(255)", "sample values:['The Nanny', 'Heartbeat of Our Times', 'Moon Over Miami']"], ["network", "VARCHAR(255)", "sample values:['ABC TV', 'Network Ten', 'Seven Network']"], ["debut_date", "VARCHAR(255)", "sample values:['5 January', '28 January', '3 January']"]]}

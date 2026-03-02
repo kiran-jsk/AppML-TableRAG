@@ -1,0 +1,1 @@
+{"table_name": "t_2005_lexus_cup_0", "column_list": [["golfer", "VARCHAR(255)", "sample values:['Jeong Jang', 'Carin Koch', 'Karen Stupples']"], ["country", "VARCHAR(255)", "sample values:['Philippines', 'Taiwan', 'Sweden']"], ["wins", "INT", "sample values:['1', '3', '2']"], ["halves", "INT", "sample values:['0', '1']"], ["losses", "INT", "sample values:['1', '0', '2']"]]}

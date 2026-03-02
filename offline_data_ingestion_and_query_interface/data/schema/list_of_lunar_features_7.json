@@ -1,0 +1,1 @@
+{"table_name": "list_of_lunar_features_7", "column_list": [["name", "VARCHAR(255)", "sample values:['Dorsa Ewing', 'Dorsa Sorby', 'Dorsa Rubey']"], ["dia", "VARCHAR(255)", "sample values:['100 km', '136 km', '70 km']"], ["name_origin", "VARCHAR(255)", "sample values:['Emile Argand ( 1879-1940 )', 'Cato the Elder ( 234-149 B.C . )', 'Thomas Burnet ( 1635-1715 )']"]]}

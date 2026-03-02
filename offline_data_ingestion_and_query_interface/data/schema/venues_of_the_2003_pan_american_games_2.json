@@ -1,0 +1,1 @@
+{"table_name": "venues_of_the_2003_pan_american_games_2", "column_list": [["venue", "VARCHAR(255)", "sample values:['Sebelen Bowling Center', 'Sans Souci', 'Feria Ganadera']"], ["sports", "VARCHAR(255)", "sample values:['Boxing', 'Modern pentathlon Volleyball ( beach )', 'Shooting']"], ["capacity", "VARCHAR(255)", "sample values:['16,500', '800', '4,000']"]]}

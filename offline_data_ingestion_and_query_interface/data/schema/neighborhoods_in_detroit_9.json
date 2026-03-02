@@ -1,0 +1,1 @@
+{"table_name": "neighborhoods_in_detroit_9", "column_list": [["name", "VARCHAR(255)", "sample values:['West Vernor-Junction Historic District', 'Westside Industrial', 'Mexicantown']"], ["location", "VARCHAR(255)", "sample values:['no sample values available']"], ["summary", "VARCHAR(255)", "sample values:['no sample values available']"]]}

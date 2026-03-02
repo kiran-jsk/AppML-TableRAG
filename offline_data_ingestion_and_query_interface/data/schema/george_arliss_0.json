@@ -1,0 +1,1 @@
+{"table_name": "george_arliss_0", "column_list": [["year", "INT", "sample values:['1923', '1921', '1934']"], ["title", "VARCHAR(255)", "sample values:['The Green Goddess', 'Disraeli', 'Voltaire']"], ["role", "VARCHAR(255)", "sample values:['Dr. Muller', 'Mayer Rothschild / Nathan Rothschild', 'Duke of Wellington']"]]}

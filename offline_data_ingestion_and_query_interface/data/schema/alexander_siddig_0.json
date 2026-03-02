@@ -1,0 +1,1 @@
+{"table_name": "alexander_siddig_0", "column_list": [["year", "INT", "sample values:['2005', '2013', '2008']"], ["film", "VARCHAR(255)", "sample values:['The Hamburg Cell', 'Miral', 'The Nativity Story']"], ["role", "VARCHAR(255)", "sample values:['Tareq Khalifa', 'Prince Nasir Al-Subaai', 'Robert']"]]}

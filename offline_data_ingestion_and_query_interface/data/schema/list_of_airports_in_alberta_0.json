@@ -1,0 +1,1 @@
+{"table_name": "list_of_airports_in_alberta_0", "column_list": [["community", "VARCHAR(255)", "sample values:['Bassano', 'Airdrie', 'Benalto']"], ["airport_name", "VARCHAR(255)", "sample values:['Beaverlodge/Clanachan Aerodrome', 'Bassano Airport', 'Bassano ( Health Centre ) Heliport']"], ["tc_lid", "VARCHAR(255)", "sample values:['CBH7', 'CFM2', 'CHC3']"]]}

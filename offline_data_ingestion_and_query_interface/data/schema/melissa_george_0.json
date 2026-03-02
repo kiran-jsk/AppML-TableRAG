@@ -1,0 +1,1 @@
+{"table_name": "melissa_george_0", "column_list": [["year", "INT", "sample values:['2013', '2005', '2017']"], ["title", "VARCHAR(255)", "sample values:['Sugar & Spice', 'The Limey', \"Devil 's Eye\"]"], ["role", "VARCHAR(255)", "sample values:['May', 'Kathy Lutz', 'Janet']"]]}

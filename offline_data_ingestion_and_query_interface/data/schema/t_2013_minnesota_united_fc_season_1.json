@@ -1,0 +1,1 @@
+{"table_name": "t_2013_minnesota_united_fc_season_1", "column_list": [["date", "VARCHAR(255)", "sample values:['July 4 , 2013', 'April 2013', 'August 1 , 2013']"], ["player", "VARCHAR(255)", "sample values:['Neil Hlavaty', 'Martin Nuñez', 'Bryan Arguez']"], ["to", "VARCHAR(255)", "sample values:['Carolina Railhawks', 'VSI Tampa Bay', 'Portland Timbers Reserves']"]]}

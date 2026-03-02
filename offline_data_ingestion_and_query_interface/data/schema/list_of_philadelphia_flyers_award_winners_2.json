@@ -1,0 +1,1 @@
+{"table_name": "list_of_philadelphia_flyers_award_winners_2", "column_list": [["player", "VARCHAR(255)", "sample values:['Simon Gagne', 'Ron Hextall', 'Brian Boucher']"], ["position", "VARCHAR(255)", "sample values:['Defense', 'Forward', 'Goaltender']"], ["season", "VARCHAR(255)", "sample values:['2003-04', '1994-95', '2015-16']"]]}

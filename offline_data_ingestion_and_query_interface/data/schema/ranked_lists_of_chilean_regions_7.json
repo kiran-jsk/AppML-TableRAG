@@ -1,0 +1,1 @@
+{"table_name": "ranked_lists_of_chilean_regions_7", "column_list": [["region", "VARCHAR(255)", "sample values:['Valparaíso', 'Araucanía', 'Coquimbo']"], ["gdp_ppp", "FLOAT", "sample values:['9.076', '10.998', '30.758']"], ["comparable_country", "VARCHAR(255)", "sample values:['The Bahamas', 'Austria', 'Swaziland']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_1998_in_australian_television_0", "column_list": [["program", "VARCHAR(255)", "sample values:['Denise', 'The Wiggles', 'Hot Streak']"], ["channel", "VARCHAR(255)", "sample values:['ABC TV', 'SBS TV', 'Seven Network']"], ["debut_date", "VARCHAR(255)", "sample values:['11 May', '20 May', '20 April']"]]}

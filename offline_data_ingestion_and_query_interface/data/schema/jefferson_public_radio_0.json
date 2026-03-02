@@ -1,0 +1,1 @@
+{"table_name": "jefferson_public_radio_0", "column_list": [["location", "VARCHAR(255)", "sample values:['McCloud , California', 'Eureka , California', 'Roseburg , Oregon']"], ["frequency", "VARCHAR(255)", "sample values:['102.5 FM', '91.3 FM', '94.1 FM']"], ["call_sign", "VARCHAR(255)", "sample values:['KLMF', 'KHEC', 'KZBY']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_oldest_buildings_in_canada_9", "column_list": [["building", "VARCHAR(255)", "sample values:['Almighty Voice Jailhouse', 'Powder Magazine', 'Holy Trinity Anglican Church']"], ["built", "INT", "sample values:['1890', '1854', '1880']"], ["city", "VARCHAR(255)", "sample values:['Regina', 'Abernethy', 'Stanley Mission']"]]}

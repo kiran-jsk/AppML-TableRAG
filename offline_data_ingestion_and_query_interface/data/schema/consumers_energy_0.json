@@ -1,0 +1,1 @@
+{"table_name": "consumers_energy_0", "column_list": [["plant", "VARCHAR(255)", "sample values:['Hardy Dam', 'Rogers Hydro', 'Five Channels Dam']"], ["river", "VARCHAR(255)", "sample values:['Kalamazoo', 'Grand', 'Muskegon']"], ["power_mw", "INT", "sample values:['5', '3', '6']"]]}

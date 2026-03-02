@@ -1,0 +1,1 @@
+{"table_name": "new_democratic_party_candidates_2008_canadian_federal_election_8", "column_list": [["riding", "VARCHAR(255)", "sample values:['Edmonton - Leduc', 'Calgary West', 'Fort McMurray - Athabasca']"], ["candidate", "VARCHAR(255)", "sample values:['Mark Sandilands', 'Vinay Dey', 'Ian Vaughan']"], ["gender", "VARCHAR(255)", "sample values:['F', 'M']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "european_youth_forum_0", "column_list": [["date", "VARCHAR(255)", "sample values:['2003-2004', '2019-2020', '2007-2008']"], ["president", "VARCHAR(255)", "sample values:['Mr Tine Radinja', 'Mr Peter Matjašič', 'Ms Carina Autengruber']"], ["nationality", "VARCHAR(255)", "sample values:['Lithuania', 'Italy', 'Spain']"]]}

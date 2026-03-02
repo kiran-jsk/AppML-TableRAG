@@ -1,0 +1,1 @@
+{"table_name": "goya_award_for_best_director_0", "column_list": [["name", "VARCHAR(255)", "sample values:['J . A. Bayona', 'Ricardo Franco', 'Fernando Fernán Gómez']"], ["awards", "INT", "sample values:['1', '2', '3']"], ["nominations", "INT", "sample values:['6', '10', '4']"]]}

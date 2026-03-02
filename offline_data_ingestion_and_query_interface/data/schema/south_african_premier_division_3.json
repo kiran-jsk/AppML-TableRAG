@@ -1,0 +1,1 @@
+{"table_name": "south_african_premier_division_3", "column_list": [["club", "VARCHAR(255)", "sample values:['AmaZulu', 'African Wanderers', 'Bay United']"], ["number_of_seasons_in_premier_division", "INT", "sample values:['5', '18', '8']"], ["seasons", "VARCHAR(255)", "sample values:['all', '1996/97 , 1997/98 , 1998/99', '2006/07']"]]}

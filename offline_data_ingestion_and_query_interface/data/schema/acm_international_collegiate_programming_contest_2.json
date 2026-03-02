@@ -1,0 +1,1 @@
+{"table_name": "acm_international_collegiate_programming_contest_2", "column_list": [["winner", "INT", "sample values:['4', '17', '1']"], ["country", "VARCHAR(255)", "sample values:['Czech Republic', 'China', 'Australia']"], ["most_recent_win", "INT", "sample values:['1992', '2007', '1997']"]]}

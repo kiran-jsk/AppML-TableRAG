@@ -1,0 +1,1 @@
+{"table_name": "county_of_nares_0", "column_list": [["parish", "VARCHAR(255)", "sample values:['Bellenden Ker', 'Mourilyan', 'East Barron']"], ["lga", "VARCHAR(255)", "sample values:['Cassowary Coast', 'Mareeba', 'Cairns']"], ["towns", "VARCHAR(255)", "sample values:['Cairns , Kuranda', 'Japoon', 'Babinda , Bellenden Ker , Miriwinni']"]]}

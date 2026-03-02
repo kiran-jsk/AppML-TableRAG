@@ -1,0 +1,1 @@
+{"table_name": "list_of_persepolis_f", "column_list": [["name", "VARCHAR(255)", "sample values:['Hadi Tavoosi', 'Homayoun Behzadi', 'Esmaeil Haj Rahimipour']"], ["position", "VARCHAR(255)", "sample values:['Forward', 'Defender', 'Midfielder']"], ["persepolis_career", "VARCHAR(255)", "sample values:['1968-74', '1968-69 , 1970-76', '1970-75']"]]}

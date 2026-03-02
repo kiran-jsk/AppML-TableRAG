@@ -1,0 +1,1 @@
+{"table_name": "hynden_walch_1", "column_list": [["year", "VARCHAR(255)", "sample values:['2005', '2007', '2005-06']"], ["title", "VARCHAR(255)", "sample values:['Stanley', 'Catscratch', 'The Drew Carey Show']"], ["role", "VARCHAR(255)", "sample values:['Sarah Fisher', 'Ace ( voice )', 'Amy Stapleton ( voice )']"]]}

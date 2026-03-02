@@ -1,0 +1,1 @@
+{"table_name": "afro_asian_club_championship_3", "column_list": [["year", "INT", "sample values:['1999', '1986', '1989']"], ["winning_club", "VARCHAR(255)", "sample values:['Thai Farmers Bank', 'Busan Daewoo Royals', 'Ilhwa Chunma']"], ["coach", "VARCHAR(255)", "sample values:['Lee Jang-soo', 'Essam Baheeg', 'Youssef Zouaoui']"]]}

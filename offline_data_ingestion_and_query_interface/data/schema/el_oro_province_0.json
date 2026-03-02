@@ -1,0 +1,1 @@
+{"table_name": "el_oro_province_0", "column_list": [["canton", "VARCHAR(255)", "sample values:['Chilla', 'El Guabo', 'Balsas']"], ["pop", "VARCHAR(255)", "sample values:['5,348', '23,246', '40,285']"], ["area_km", "INT", "sample values:['147', '328', '278']"], ["seat_capital", "VARCHAR(255)", "sample values:['Machala', 'Chilla', 'El Guabo']"]]}

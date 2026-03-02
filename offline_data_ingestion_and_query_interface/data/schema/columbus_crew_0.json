@@ -1,0 +1,1 @@
+{"table_name": "columbus_crew_0", "column_list": [["no", "INT", "sample values:['18', '1', '17']"], ["position", "VARCHAR(255)", "sample values:['Forward', 'Midfielder', 'Defender']"], ["player", "VARCHAR(255)", "sample values:['Vito Wormgoor', 'Pedro Santos ( DP )', 'Hector Jiménez']"], ["nation", "VARCHAR(255)", "sample values:['Curaçao', 'United States', 'Canada']"]]}

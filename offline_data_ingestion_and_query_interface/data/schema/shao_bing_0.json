@@ -1,0 +1,1 @@
+{"table_name": "shao_bing_0", "column_list": [["year", "INT", "sample values:['1999', '2004', '2008']"], ["title", "VARCHAR(255)", "sample values:['Give Love ( 愛得起 )', 'Saving General Yang ( 忠烈楊家將 )', 'My Heart Will Go On ( 還我情心 )']"], ["role", "VARCHAR(255)", "sample values:['Hilton', 'Xia Zhi', 'Li Jianqiang']"]]}

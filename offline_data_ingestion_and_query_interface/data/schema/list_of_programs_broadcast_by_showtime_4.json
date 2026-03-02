@@ -1,0 +1,1 @@
+{"table_name": "list_of_programs_broadcast_by_showtime_4", "column_list": [["title", "VARCHAR(255)", "sample values:['Secret Diary of a Call Girl', 'Masters of Sex', 'Street Time']"], ["first_broadcast", "INT", "sample values:['2007', '2008', '2005']"], ["last_broadcast", "INT", "sample values:['2013', '2008', '2007']"]]}

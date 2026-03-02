@@ -1,0 +1,1 @@
+{"table_name": "ladder_match_0", "column_list": [["wrestler", "VARCHAR(255)", "sample values:['Rob Van Dam', 'Dolph Ziggler', 'Kurt Angle']"], ["victories", "INT", "sample values:['5', '7', '2']"], ["appearances", "INT", "sample values:['7', '3', '1']"]]}

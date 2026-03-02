@@ -1,0 +1,1 @@
+{"table_name": "darien_lake_0", "column_list": [["roller_coaster", "VARCHAR(255)", "sample values:['The Predator', 'Hoot N Holler', 'Ride of Steel']"], ["opened", "INT", "sample values:['2008', '1997', '2018']"], ["manufacturer", "VARCHAR(255)", "sample values:['Intamin', 'Arrow Huss', 'Zierer']"], ["description", "VARCHAR(255)", "sample values:['no sample values available']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "doug_tennapel_0", "column_list": [["year", "INT", "sample values:['2007', '2008', '2016']"], ["title", "VARCHAR(255)", "sample values:['Bigfoot Bill : Shadow of the Mothman', 'Nnewts - The Rise of Herk', 'Ghostopolis']"], ["publisher", "VARCHAR(255)", "sample values:['Fireman Press', 'GRAPHIX', 'Image Comics']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_1975_knockout_carnival_2", "column_list": [["name", "VARCHAR(255)", "sample values:['Phil Carman', 'Gary Hardeman', 'Gary Dempsey']"], ["age", "INT", "sample values:['23', '27', '26']"], ["position", "VARCHAR(255)", "sample values:['Centre half back', 'Forward', 'Ruckman']"], ["club", "VARCHAR(255)", "sample values:['South Melbourne', 'Geelong', 'Carlton']"]]}

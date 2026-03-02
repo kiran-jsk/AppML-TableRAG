@@ -1,0 +1,1 @@
+{"table_name": "john_cahill_medal_1", "column_list": [["recipients", "VARCHAR(255)", "sample values:['Harry Phillips', 'Dick Russell', 'Thomas Smith']"], ["medals", "INT", "sample values:['3', '4', '2']"], ["seasons", "VARCHAR(255)", "sample values:['1966 , 1968 , 1970 , 1973', '2014 , 2015 , 2016', '1908 , 1909']"]]}

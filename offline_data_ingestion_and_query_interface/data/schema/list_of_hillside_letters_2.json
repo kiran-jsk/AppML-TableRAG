@@ -1,0 +1,1 @@
+{"table_name": "list_of_hillside_letters_2", "column_list": [["monogram", "VARCHAR(255)", "sample values:['B', 'M ( uncertain existence )', 'I']"], ["town", "VARCHAR(255)", "sample values:['McCamey', 'Marfa', 'Fort Davis']"], ["state", "VARCHAR(255)", "sample values:['Texas']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_new_testament_church_fathers_2", "column_list": [["title", "VARCHAR(255)", "sample values:['Didascalia', 'Acts of Thomas', 'Acts of Pilate']"], ["date", "VARCHAR(255)", "sample values:['III ?', 'IV', '400']"], ["language", "VARCHAR(255)", "sample values:['Latin', 'Aramaic', 'Syriac']"]]}

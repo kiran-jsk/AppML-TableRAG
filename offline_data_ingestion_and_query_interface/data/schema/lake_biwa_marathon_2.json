@@ -1,0 +1,1 @@
+{"table_name": "lake_biwa_marathon_2", "column_list": [["athlete", "VARCHAR(255)", "sample values:['José Ríos', 'Shinzō Koga', 'Samuel Ndungu']"], ["country", "VARCHAR(255)", "sample values:['Spain', 'Ethiopia', 'United Kingdom']"], ["wins", "INT", "sample values:['3', '2', '5']"], ["years", "VARCHAR(255)", "sample values:['1963 , 1964', '1992 , 1993', '1955 , 1957 , 1959']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "january_jones_0", "column_list": [["year", "INT", "sample values:['2004', '2014', '2015']"], ["title", "VARCHAR(255)", "sample values:['Dirty Dancing : Havana Nights', 'The Boat That Rocked', 'Good Kill']"], ["role", "VARCHAR(255)", "sample values:['Janice Taylor', 'Jeannie', 'Narrator ( voice )']"]]}

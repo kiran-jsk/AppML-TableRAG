@@ -1,0 +1,1 @@
+{"table_name": "jaime_king_0", "column_list": [["year", "INT", "sample values:['2001', '2007', '2002']"], ["title", "VARCHAR(255)", "sample values:['Four Faces of God', 'Two for the Money', 'They Wait']"], ["role", "VARCHAR(255)", "sample values:['Nathalie', 'Goldie and Wendy', 'Susan Donner']"]]}

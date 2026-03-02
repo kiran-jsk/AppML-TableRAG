@@ -1,0 +1,1 @@
+{"table_name": "uefa_women_s_champions_league_2", "column_list": [["season", "VARCHAR(255)", "sample values:['2015-16', '2017-18', '2009-10']"], ["topscorer_club", "VARCHAR(255)", "sample values:['Ada Hegerberg ( Olympique Lyonnais )', 'Milena Nikolić ( ŽFK Spartak )', 'Laura Rus ( Apollon Limassol )']"], ["goals", "INT", "sample values:['12', '9', '14']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_oklahoma_sooners_football_championships_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Jim Owens', 'Jim Tatum', 'Lee Roy Selmon']"], ["position", "VARCHAR(255)", "sample values:['OG', 'WR', 'C']"], ["tenure", "VARCHAR(255)", "sample values:['1934-1936', '1910-1912', '1946']"], ["inducted", "INT", "sample values:['1954', '1995', '2001']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_1999_world_artistic_gymnastics_championships_2", "column_list": [["rank", "FLOAT", "sample values:['5.0', '6.0', '4.0']"], ["gymnast", "VARCHAR(255)", "sample values:['Nikolai Kryukov ( RUS )', 'Alexander Beresch ( UKR )', 'Andreas Wecker ( GER )']"], ["total", "FLOAT", "sample values:['9.762', '9.725', '9.712']"]]}

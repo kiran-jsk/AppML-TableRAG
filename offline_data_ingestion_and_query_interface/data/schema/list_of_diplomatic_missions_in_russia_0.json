@@ -1,0 +1,1 @@
+{"table_name": "list_of_diplomatic_missions_in_russia_0", "column_list": [["delegation", "VARCHAR(255)", "sample values:['Azerbaijan', 'Brazil', 'Benin']"], ["mission_type", "VARCHAR(255)", "sample values:['Embassy']"], ["district", "VARCHAR(255)", "sample values:['Tagansky', 'Arbat', 'Tverskoy']"], ["mission_website", "VARCHAR(255)", "sample values:['-', 'link']"]]}

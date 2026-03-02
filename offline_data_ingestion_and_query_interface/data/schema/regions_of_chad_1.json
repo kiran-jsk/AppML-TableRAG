@@ -1,0 +1,1 @@
+{"table_name": "regions_of_chad_1", "column_list": [["key_on_map", "INT", "sample values:['15', '10', '4']"], ["region", "VARCHAR(255)", "sample values:['Ennedi', 'Moyen-Chari', 'Logone Occidental']"], ["capital", "VARCHAR(255)", "sample values:['Doba', 'Moussoro', 'Massenya']"]]}

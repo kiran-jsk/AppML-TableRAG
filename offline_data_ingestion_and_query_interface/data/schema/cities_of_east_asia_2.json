@@ -1,0 +1,1 @@
+{"table_name": "cities_of_east_asia_2", "column_list": [["city", "VARCHAR(255)", "sample values:['Chiba', 'Kawasaki', 'Sapporo']"], ["japanese", "VARCHAR(255)", "sample values:['福岡', '名古屋', '川崎']"], ["prefecture", "VARCHAR(255)", "sample values:['Fukuoka', 'Chiba', 'Hyōgo']"], ["population_2010", "VARCHAR(255)", "sample values:['717,561', '1,914,434', '1,174,209']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_2008_geylang_united_fc_season_1", "column_list": [["position", "VARCHAR(255)", "sample values:['GK', 'FW', 'DF']"], ["player", "VARCHAR(255)", "sample values:['Razali Johari', 'Ballamodou Conde', 'Abdelaziz Dnibi']"], ["transferred_to", "VARCHAR(255)", "sample values:['PSIS Semarang', 'Sengkang Punggol', 'Home United']"]]}

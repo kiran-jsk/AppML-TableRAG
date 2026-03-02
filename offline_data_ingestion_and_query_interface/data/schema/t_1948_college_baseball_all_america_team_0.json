@@ -1,0 +1,1 @@
+{"table_name": "t_1948_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Third baseman', 'Catcher', 'First baseman']"], ["name", "VARCHAR(255)", "sample values:['Jack Wallace', 'Rip Ryan', 'Frank Quinn']"], ["school", "VARCHAR(255)", "sample values:['NYU', 'Lafayette', 'Yale']"]]}

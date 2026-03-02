@@ -1,0 +1,1 @@
+{"table_name": "list_of_brazilian_military_bases_4", "column_list": [["location", "VARCHAR(255)", "sample values:['Rio de Janeiro', 'Natal', 'Salvador da Bahia']"], ["state", "VARCHAR(255)", "sample values:['Amazonas', 'Rio de Janeiro', 'Bahia']"], ["base_name", "VARCHAR(255)", "sample values:['Val de Cães Naval Base', 'Natal Naval Base', 'Almte . Castro e Silva Naval Base']"]]}

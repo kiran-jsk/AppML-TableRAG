@@ -1,0 +1,1 @@
+{"table_name": "arvind_trivedi_0", "column_list": [["title", "VARCHAR(255)", "sample values:['Kunwarbai Nu Mamerun', 'Aaj Ki Taaza Khabar', 'Jangal Mein Mangal']"], ["type", "VARCHAR(255)", "sample values:['Movie', 'TV series', 'TV serial']"], ["language", "VARCHAR(255)", "sample values:['Hindi', 'Gujarati']"], ["year", "INT", "sample values:['1973', '1988', '1982']"]]}

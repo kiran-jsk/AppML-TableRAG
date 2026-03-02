@@ -1,0 +1,1 @@
+{"table_name": "jon_hamm_0", "column_list": [["year", "INT", "sample values:['2007', '2015', '2012']"], ["title", "VARCHAR(255)", "sample values:['The Town', 'A Single Man', 'Bridesmaids']"], ["role", "VARCHAR(255)", "sample values:['Himself', 'Agent Lynch', 'Tim Jones']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "division_i_ncaa_7", "column_list": [["sport", "VARCHAR(255)", "sample values:['Football', 'Soccer', 'Gymnastics']"], ["men_s", "VARCHAR(255)", "sample values:['-', '18.0', '9.9']"], ["women_s", "VARCHAR(255)", "sample values:['12.0', '7.0', '14.0']"]]}

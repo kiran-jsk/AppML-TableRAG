@@ -1,0 +1,1 @@
+{"table_name": "pittsburgh_riverhounds_0", "column_list": [["no", "INT", "sample values:['17', '24', '20']"], ["position", "VARCHAR(255)", "sample values:['Midfielder', 'Goalkeeper', 'Defender']"], ["player", "VARCHAR(255)", "sample values:['Steevan Dos Santos', 'Tony Walls', 'Robbie Mertz']"], ["nation", "VARCHAR(255)", "sample values:['France', 'North Macedonia', 'Canada']"]]}

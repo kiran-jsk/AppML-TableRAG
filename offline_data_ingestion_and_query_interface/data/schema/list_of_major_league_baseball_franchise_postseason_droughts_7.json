@@ -1,0 +1,1 @@
+{"table_name": "list_of_major_league_baseball_franchise_postseason_droughts_7", "column_list": [["seasons", "INT", "sample values:['1', '4', '6']"], ["team", "VARCHAR(255)", "sample values:['Arizona Diamondbacks', 'Los Angeles Angels', 'Seattle Mariners *']"], ["last_appearance", "VARCHAR(255)", "sample values:['2018 NL Wild Card', '2006 NLDS', '2016 NL Wild Card']"]]}

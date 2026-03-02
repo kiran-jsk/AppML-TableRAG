@@ -1,0 +1,1 @@
+{"table_name": "fountains_in_portland_oregon_0", "column_list": [["title", "VARCHAR(255)", "sample values:['The Dreamer', 'Pioneer Courthouse Square Waterfall Fountain', 'Animals in Pools']"], ["designer_s", "VARCHAR(255)", "sample values:['Will Martin', 'Olin Levi Warner', 'Manuel Izquierdo']"], ["year", "VARCHAR(255)", "sample values:['2000', '1888', '1988']"]]}

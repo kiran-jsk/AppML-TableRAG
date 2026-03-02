@@ -1,0 +1,1 @@
+{"table_name": "t_2002_afl_draft_4", "column_list": [["player", "VARCHAR(255)", "sample values:['John Baird', 'Paul Chambers', 'Jarad Rooke']"], ["recruited_from", "VARCHAR(255)", "sample values:['West Perth', 'Western Jets', 'Oakleigh Chargers']"], ["club", "VARCHAR(255)", "sample values:['Carlton', 'Melbourne', 'Adelaide Crows']"]]}

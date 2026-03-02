@@ -1,0 +1,1 @@
+{"table_name": "anthony_m", "column_list": [["year", "INT", "sample values:['2011', '2008', '2009']"], ["artist", "VARCHAR(255)", "sample values:['The Cheetah Girls feat . Miley Cyrus and Everlife', 'Usher', 'Tank']"], ["song", "VARCHAR(255)", "sample values:['Lovers', \"Baby It 's Ova\", 'Love Em All ( Alt Version )']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "jim_parrack_0", "column_list": [["year", "VARCHAR(255)", "sample values:['2012', '2020', '2018']"], ["title", "VARCHAR(255)", "sample values:['Standoff', 'Alcatraz', 'Supernatural']"], ["role", "VARCHAR(255)", "sample values:['Paul Mulford', 'Ken', 'Phil']"], ["appearance", "VARCHAR(255)", "sample values:['Sex and Violence', '1 episode', 'Series regular']"]]}

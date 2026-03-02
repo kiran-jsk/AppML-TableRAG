@@ -1,0 +1,1 @@
+{"table_name": "fiba_basketball_world_cup_records_1", "column_list": [["year", "INT", "sample values:['2010', '1982', '2014']"], ["player", "VARCHAR(255)", "sample values:['Oscar Schmidt', 'Alberto Herreros', 'Nikos Galis']"], ["total_points_scored", "INT", "sample values:['163', '86', '140']"]]}

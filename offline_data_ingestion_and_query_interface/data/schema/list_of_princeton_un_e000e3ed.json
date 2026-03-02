@@ -1,0 +1,1 @@
+{"table_name": "list_of_princeton_un_e000e3ed", "column_list": [["name", "VARCHAR(255)", "sample values:['Peter V. Daniel', 'Samuel Alito', 'Sonia Sotomayor']"], ["affiliation", "VARCHAR(255)", "sample values:['B 1788', 'B 1763', 'B 1790']"], ["service", "VARCHAR(255)", "sample values:['1823-43', '1955-71', '2010-']"]]}

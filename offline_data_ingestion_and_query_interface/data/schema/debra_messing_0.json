@@ -1,0 +1,1 @@
+{"table_name": "debra_messing_0", "column_list": [["year", "INT", "sample values:['2007', '1995', '2004']"], ["title", "VARCHAR(255)", "sample values:['Searching', 'The Women', 'Lucky You']"], ["role", "VARCHAR(255)", "sample values:['Sarah Rodriguez', 'Edie Cohen', 'Lt. Penelope Carpenter']"]]}

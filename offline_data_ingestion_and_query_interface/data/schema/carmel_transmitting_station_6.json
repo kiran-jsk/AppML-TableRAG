@@ -1,0 +1,1 @@
+{"table_name": "carmel_transmitting_station_6", "column_list": [["frequency", "VARCHAR(255)", "sample values:['95.1 MHz', '88.4 MHz', '98.0 MHz']"], ["kw", "FLOAT", "sample values:['1.4', '3.0']"], ["service", "VARCHAR(255)", "sample values:['BBC Radio Wales', 'BBC Radio 3', '97.1 Radio Carmarthenshire']"]]}

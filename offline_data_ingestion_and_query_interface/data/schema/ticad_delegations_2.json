@@ -1,0 +1,1 @@
+{"table_name": "ticad_delegations_2", "column_list": [["flag", "VARCHAR(255)", "sample values:['Benin', 'Malawi', 'Zambia']"], ["nation", "VARCHAR(255)", "sample values:['Gabon', 'Malawi', 'Mozambique']"], ["head_of_state", "VARCHAR(255)", "sample values:['Blaise Compaoré', 'Yayi Boni', 'Thabo Mbeki']"], ["office", "VARCHAR(255)", "sample values:['President', 'King']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_1962_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Shortstop', 'Second baseman', 'First baseman']"], ["name", "VARCHAR(255)", "sample values:['Larry Nichols', 'Dan Schneider', 'Buddy Teagle']"], ["school", "VARCHAR(255)", "sample values:['Illinois', 'Santa Clara', 'Maryland']"]]}

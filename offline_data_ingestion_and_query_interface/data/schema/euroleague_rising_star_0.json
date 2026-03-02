@@ -1,0 +1,1 @@
+{"table_name": "euroleague_rising_star_0", "column_list": [["season", "VARCHAR(255)", "sample values:['2005-06', '2010-11', '2012-13']"], ["rising_star", "VARCHAR(255)", "sample values:['Nikola Mirotić', 'Nikola Mirotić ( 2× )', 'Bogdan Bogdanović ( 2× )']"], ["team", "VARCHAR(255)", "sample values:['Armani Jeans Milano', 'Benetton Treviso', 'DKV Joventut']"]]}

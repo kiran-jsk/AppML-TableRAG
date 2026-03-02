@@ -1,0 +1,1 @@
+{"table_name": "fam_football_awards_3", "column_list": [["seasons", "VARCHAR(255)", "sample values:['2005-06', '2010', '2015']"], ["footballers", "VARCHAR(255)", "sample values:['Liew Kit Kong', 'Indra Putra Mahayuddin', 'Norshahrul Idlan Talaha']"], ["teams_clubs", "VARCHAR(255)", "sample values:['Kedah FA', 'Kelantan FA', \"Johor Darul Ta'zim F.C\"]"]]}

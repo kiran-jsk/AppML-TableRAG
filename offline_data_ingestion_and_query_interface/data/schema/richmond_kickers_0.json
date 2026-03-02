@@ -1,0 +1,1 @@
+{"table_name": "richmond_kickers_0", "column_list": [["no", "INT", "sample values:['20', '5', '3']"], ["position", "VARCHAR(255)", "sample values:['Defender', 'Midfielder', 'Goalkeeper']"], ["player", "VARCHAR(255)", "sample values:['Kyle Venter', 'Ivan Magalhães', 'Wahab Ackwei']"], ["nation", "VARCHAR(255)", "sample values:['United States', 'Japan', 'Brazil']"]]}

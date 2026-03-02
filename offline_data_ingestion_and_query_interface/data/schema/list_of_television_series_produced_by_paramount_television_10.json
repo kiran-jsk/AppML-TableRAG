@@ -1,0 +1,1 @@
+{"table_name": "list_of_television_series_produced_by_paramount_television_10", "column_list": [["title", "VARCHAR(255)", "sample values:[\"MTV 's Oddities\", 'PostModern MTV', 'Beavis and Butt-Head']"], ["years", "VARCHAR(255)", "sample values:['1997-2002', '1994-1995', '1995-1998']"], ["network", "VARCHAR(255)", "sample values:['VH1', 'MTV', 'MTV Syndication']"]]}

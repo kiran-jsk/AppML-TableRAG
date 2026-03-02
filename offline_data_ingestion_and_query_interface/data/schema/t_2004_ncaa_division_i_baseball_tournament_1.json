@@ -1,0 +1,1 @@
+{"table_name": "t_2004_ncaa_division_i_baseball_tournament_1", "column_list": [["conference", "VARCHAR(255)", "sample values:['Conference USA', 'Atlantic 10', 'Independent']"], ["total", "INT", "sample values:['1', '9', '4']"], ["schools", "VARCHAR(255)", "sample values:['Arizona , Arizona State , Stanford , UCLA , Washington', 'Stony Brook', 'Youngstown State']"]]}

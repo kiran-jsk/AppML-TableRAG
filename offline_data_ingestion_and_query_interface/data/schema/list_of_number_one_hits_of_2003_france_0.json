@@ -1,0 +1,1 @@
+{"table_name": "list_of_number_one_hits_of_2003_france_0", "column_list": [["pos", "INT", "sample values:['4', '5', '2']"], ["artist", "VARCHAR(255)", "sample values:['Multi-interprètes', \"Diam 's\", 'Tragédie']"], ["title", "VARCHAR(255)", "sample values:['DJ', 'Entre Nous', 'Le Frunkp']"], ["sales", "VARCHAR(255)", "sample values:['530,000', '1,050,000', '508,000']"]]}

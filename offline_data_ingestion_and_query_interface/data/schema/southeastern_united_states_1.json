@@ -1,0 +1,1 @@
+{"table_name": "southeastern_united_states_1", "column_list": [["rank", "INT", "sample values:['1', '17', '15']"], ["city", "VARCHAR(255)", "sample values:['Tampa', 'Nashville', 'Norfolk']"], ["state", "VARCHAR(255)", "sample values:['Kentucky', 'Virginia', 'Louisiana']"], ["population_2015", "VARCHAR(255)", "sample values:['452,745', '463,878', '621,849']"]]}

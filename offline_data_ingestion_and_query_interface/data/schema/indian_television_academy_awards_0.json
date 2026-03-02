@@ -1,0 +1,1 @@
+{"table_name": "indian_television_academy_awards_0", "column_list": [["year", "INT", "sample values:['2011', '2007', '2009']"], ["show", "VARCHAR(255)", "sample values:['Aap Ki Kachehri', 'Bigg Boss 8', 'Fame Gurukul']"], ["channel", "VARCHAR(255)", "sample values:['Colors TV', 'Star Plus', 'Sony TV']"]]}

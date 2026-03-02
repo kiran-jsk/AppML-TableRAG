@@ -1,0 +1,1 @@
+{"table_name": "list_of_german_dishes_8", "column_list": [["name", "VARCHAR(255)", "sample values:['Marmorkuchen', 'Hamburger Aalsuppe [ de ]', 'Knackwurst']"], ["type", "VARCHAR(255)", "sample values:['Main course', 'Dessert', 'Snack']"], ["description", "VARCHAR(255)", "sample values:['A bread dish that is made with vegetables and shrimp']"]]}

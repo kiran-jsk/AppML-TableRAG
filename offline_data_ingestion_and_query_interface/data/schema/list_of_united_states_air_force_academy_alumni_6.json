@@ -1,0 +1,1 @@
+{"table_name": "list_of_united_states_air_force_academy_alumni_6", "column_list": [["name", "VARCHAR(255)", "sample values:['James B. Smith', 'Michael L. Mikey Weinstein', 'William T Thompson']"], ["class_year", "INT", "sample values:['1979', '1988', '1964']"], ["notability", "VARCHAR(255)", "sample values:['no sample values available']"]]}

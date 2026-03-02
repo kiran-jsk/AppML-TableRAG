@@ -1,0 +1,1 @@
+{"table_name": "adidas_tango_12_0", "column_list": [["year", "VARCHAR(255)", "sample values:['1978-1988', '2011', '2012']"], ["tango_variation", "VARCHAR(255)", "sample values:['Adidas Tango Argentina 12', 'Prime', 'Adidas Cafusa']"], ["competition", "VARCHAR(255)", "sample values:['2011-12 Bundesliga', 'UEFA Euro 2012 Final', '2011-12 UEFA Europa League']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "sc_toronto_0", "column_list": [["years", "VARCHAR(255)", "sample values:['2010-2011', '2002', '2003-2004']"], ["name", "VARCHAR(255)", "sample values:['Victor Cameira', 'Paulo Almas', 'Jorge Armua']"], ["nation", "VARCHAR(255)", "sample values:['Canada', 'Uruguay', 'Portugal']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "javelin_throw_5", "column_list": [["year", "INT", "sample values:['1977', '1974', '1970']"], ["mark", "FLOAT", "sample values:['90.68', '93.84', '99.72']"], ["athlete", "VARCHAR(255)", "sample values:['Pauli Nevala ( FIN )', 'Uwe Hohn ( GDR )', 'Detlef Michel ( GDR )']"], ["place", "VARCHAR(255)", "sample values:['Stockholm', 'Montreal', 'Leverkusen']"]]}

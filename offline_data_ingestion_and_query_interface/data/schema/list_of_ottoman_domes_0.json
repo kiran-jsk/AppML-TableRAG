@@ -1,0 +1,1 @@
+{"table_name": "list_of_ottoman_domes_0", "column_list": [["diameter", "FLOAT", "sample values:['26.0', '25.0', '12.5']"], ["name_part", "VARCHAR(255)", "sample values:['Yavuz Selim Mosque', 'Mihrimah Mosque', 'Suleymaniye Mosque']"], ["location", "VARCHAR(255)", "sample values:['Istanbul', 'Edirne', 'Bursa']"], ["built", "INT", "sample values:['1558', '1574', '1665']"]]}

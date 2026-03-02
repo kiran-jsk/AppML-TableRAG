@@ -1,0 +1,1 @@
+{"table_name": "southeastern_conference_baseball_tournament_0", "column_list": [["school", "VARCHAR(255)", "sample values:['Auburn', 'Ole Miss', 'Florida']"], ["appearances", "INT", "sample values:['6', '3', '7']"], ["championships", "INT", "sample values:['4', '0', '5']"]]}

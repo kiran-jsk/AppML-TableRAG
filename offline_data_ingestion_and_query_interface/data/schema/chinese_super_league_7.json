@@ -1,0 +1,1 @@
+{"table_name": "chinese_super_league_7", "column_list": [["year", "INT", "sample values:['2014', '2005', '2016']"], ["top_scorer", "VARCHAR(255)", "sample values:['Wu Lei', 'Li Jinyu', 'Ricardo Goulart']"], ["club", "VARCHAR(255)", "sample values:['Shanghai SIPG', 'Tianjin Teda', 'Shandong Luneng Taishan']"], ["goals", "INT", "sample values:['22', '26', '23']"]]}

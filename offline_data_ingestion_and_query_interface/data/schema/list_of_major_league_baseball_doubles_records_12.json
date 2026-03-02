@@ -1,0 +1,1 @@
+{"table_name": "list_of_major_league_baseball_doubles_records_12", "column_list": [["doubles", "INT", "sample values:['356', '352', '351']"], ["team", "VARCHAR(255)", "sample values:['Boston Red Sox', 'Toronto Blue Jays', 'Detroit Tigers']"], ["season", "INT", "sample values:['1936', '2007', '1930']"]]}

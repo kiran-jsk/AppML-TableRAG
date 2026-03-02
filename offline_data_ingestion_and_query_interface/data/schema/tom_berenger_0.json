@@ -1,0 +1,1 @@
+{"table_name": "tom_berenger_0", "column_list": [["year", "INT", "sample values:['1986', '1976', '1990']"], ["title", "VARCHAR(255)", "sample values:['The Sentinel', 'Platoon', 'Eddie and the Cruisers']"], ["role", "VARCHAR(255)", "sample values:['Man at end', 'Sergeant Barnes', 'Richard Moore']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "atlasjet_1", "column_list": [["aircraft", "VARCHAR(255)", "sample values:['Airbus A319-100', 'Airbus A330-200', 'Bombardier CRJ700']"], ["introduced", "VARCHAR(255)", "sample values:['2005', '2004 2010', '2006']"], ["retired", "VARCHAR(255)", "sample values:['2010', '2005 2011', '2019']"]]}

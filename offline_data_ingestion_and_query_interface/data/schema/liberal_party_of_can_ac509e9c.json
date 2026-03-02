@@ -1,0 +1,1 @@
+{"table_name": "liberal_party_of_can_ac509e9c", "column_list": [["riding", "VARCHAR(255)", "sample values:['Chilliwack - Fraser Canyon', 'Fleetwood - Port Kells', 'Kootenay - Columbia']"], ["candidate_s_name", "VARCHAR(255)", "sample values:['Brenda Locke', 'Betty Aitchison', 'Michelle Hassen']"], ["gender", "VARCHAR(255)", "sample values:['M', 'F']"]]}

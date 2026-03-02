@@ -1,0 +1,1 @@
+{"table_name": "list_of_2012_indian_premier_league_personnel_changes_0", "column_list": [["player", "VARCHAR(255)", "sample values:['Kuldeep Raval', 'Biplab Samantray', 'Syed Quadri']"], ["to", "VARCHAR(255)", "sample values:['Mumbai Indians', 'Kings XI Punjab', 'Kolkata Knight Riders']"], ["season", "VARCHAR(255)", "sample values:['2012', '2012-13']"]]}

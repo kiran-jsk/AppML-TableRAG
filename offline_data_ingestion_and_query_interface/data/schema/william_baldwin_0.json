@@ -1,0 +1,1 @@
+{"table_name": "william_baldwin_0", "column_list": [["year", "INT", "sample values:['1996', '1993', '2003']"], ["title", "VARCHAR(255)", "sample values:['Relative Values', 'One Eyed King', 'Bulworth']"], ["role", "VARCHAR(255)", "sample values:['Zeke Hawkins', 'Garet', 'Joe Casella']"]]}

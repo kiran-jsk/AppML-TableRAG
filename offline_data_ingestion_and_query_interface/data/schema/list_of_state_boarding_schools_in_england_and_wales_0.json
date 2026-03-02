@@ -1,0 +1,1 @@
+{"table_name": "list_of_state_boarding_schools_in_england_and_wales_0", "column_list": [["school", "VARCHAR(255)", "sample values:['Keswick School', 'Beechen Cliff School', 'Burleigh Community College']"], ["lea", "VARCHAR(255)", "sample values:['Cumbria', 'Leicestershire', 'Hertfordshire']"], ["gender", "VARCHAR(255)", "sample values:['Boys', 'Mixed']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "aidan_turner_0", "column_list": [["year", "INT", "sample values:['2017', '2008', '2016']"], ["title", "VARCHAR(255)", "sample values:['The Hobbit : The Battle of the Five Armies', 'The Hobbit : The Desolation of Smaug', 'The Sound of People']"], ["role", "VARCHAR(255)", "sample values:['Father', 'Theodoro', 'Young Calvin Barr']"]]}

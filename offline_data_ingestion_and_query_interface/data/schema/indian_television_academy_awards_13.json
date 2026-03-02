@@ -1,0 +1,1 @@
+{"table_name": "indian_television_academy_awards_13", "column_list": [["year", "INT", "sample values:['2005', '2007', '2012']"], ["name", "VARCHAR(255)", "sample values:['Neeta Lulla', 'Winnie Malhotra & Neelu Shroff', 'Nidhi Yasha']"], ["show", "VARCHAR(255)", "sample values:['Shobha Somnath Ki', 'Chittod Ki Rani Padmini Ka Johur', 'Jai Shri Krishna']"]]}

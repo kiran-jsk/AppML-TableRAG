@@ -1,0 +1,1 @@
+{"table_name": "list_of_hillside_letters_0", "column_list": [["monogram", "VARCHAR(255)", "sample values:['C', 'LHS', 'H']"], ["town", "VARCHAR(255)", "sample values:['La Veta', 'Weston', 'Manassa']"], ["state", "VARCHAR(255)", "sample values:['Colorado']"]]}

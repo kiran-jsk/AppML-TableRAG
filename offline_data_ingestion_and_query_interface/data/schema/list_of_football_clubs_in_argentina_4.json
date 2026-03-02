@@ -1,0 +1,1 @@
+{"table_name": "list_of_football_clubs_in_argentina_4", "column_list": [["club", "VARCHAR(255)", "sample values:['Central Ballester', 'Sportivo Barracas', 'Atlas']"], ["city", "VARCHAR(255)", "sample values:['Burzaco', 'Villa Sarmiento', 'Rosario']"], ["province", "VARCHAR(255)", "sample values:['( autonomous city )', 'Santa Fe', 'Buenos Aires']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_2013_thai_division_2_league_northern_region_1", "column_list": [["team", "VARCHAR(255)", "sample values:['Phetchabun', 'Nan', 'Chiangrai']"], ["kit_manufacturer", "VARCHAR(255)", "sample values:['Kela', 'Ego Sports', 'Ego Sport']"], ["shirt_sponsor", "VARCHAR(255)", "sample values:['Red Bull And Leo Beer', 'Fairway And Mawin', '-']"]]}

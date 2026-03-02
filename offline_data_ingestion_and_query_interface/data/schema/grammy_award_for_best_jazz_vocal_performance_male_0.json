@@ -1,0 +1,1 @@
+{"table_name": "grammy_award_for_best_jazz_vocal_performance_male_0", "column_list": [["year", "INT", "sample values:['1989', '1988', '1986']"], ["performing_artist_s", "VARCHAR(255)", "sample values:['Mel Tormé', '-', 'Al Jarreau']"], ["work", "VARCHAR(255)", "sample values:['Top Drawer', 'Brothers', 'We Are in Love']"], ["nominees", "VARCHAR(255)", "sample values:['-']"]]}

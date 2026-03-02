@@ -1,0 +1,1 @@
+{"table_name": "list_of_oregon_state_university_alumni_2", "column_list": [["name", "VARCHAR(255)", "sample values:['Thomas J. Autzen', 'John A . Young', 'Don Robert']"], ["attended", "VARCHAR(255)", "sample values:['1905-1909', '? -1953', '?']"], ["notability", "VARCHAR(255)", "sample values:['Co-founder of E*TRADE', 'CEO of Experian', 'Plywood manufacturing pioneer']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "alo_wallis_and_futuna_0", "column_list": [["village", "VARCHAR(255)", "sample values:['Poi', 'Ono', \"Mala ' e\"]"], ["population", "INT", "sample values:['432', '226', '738']"], ["district", "VARCHAR(255)", "sample values:['Alo']"], ["island", "VARCHAR(255)", "sample values:['Alofi', 'Futuna']"]]}

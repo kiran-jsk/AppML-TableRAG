@@ -1,0 +1,1 @@
+{"table_name": "list_of_university_of_south_carolina_people_10", "column_list": [["name", "VARCHAR(255)", "sample values:['Warren R. Davis', 'Mendel Jackson Davis', 'Robert B. Campbell']"], ["class_year", "FLOAT", "sample values:['1920.0', '1834.0', '1818.0']"], ["term_in_office", "VARCHAR(255)", "sample values:['1822-1829', '1891-1894', '1853-1857']"]]}

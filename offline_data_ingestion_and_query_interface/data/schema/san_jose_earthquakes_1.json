@@ -1,0 +1,1 @@
+{"table_name": "san_jose_earthquakes_1", "column_list": [["no", "INT", "sample values:['11', '19', '23']"], ["position", "VARCHAR(255)", "sample values:['Goalkeeper', 'Defender', 'Midfielder']"], ["player", "VARCHAR(255)", "sample values:['Danny Hoesen', 'Carlos Fierro', 'Nick Lima ( HG )']"], ["nation", "VARCHAR(255)", "sample values:['United States', 'Germany', 'Peru']"]]}

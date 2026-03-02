@@ -1,0 +1,1 @@
+{"table_name": "lily_rabe_2", "column_list": [["year", "VARCHAR(255)", "sample values:['2015', '2005', '2009']"], ["title", "VARCHAR(255)", "sample values:['Colder Than Here', 'The Merchant of Venice', 'Miss Julie']"], ["role", "VARCHAR(255)", "sample values:['Rosalind', 'Annelle Dupuy-Desoto', 'Portia']"]]}

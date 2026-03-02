@@ -1,0 +1,1 @@
+{"table_name": "veikkausliiga_2", "column_list": [["player", "VARCHAR(255)", "sample values:['Rami Nieminen', 'Tommi Kautonen', 'Rafael']"], ["time", "VARCHAR(255)", "sample values:['2003- present', '1999-2017', '1990-2006']"], ["matches", "INT", "sample values:['373', '347', '371']"]]}

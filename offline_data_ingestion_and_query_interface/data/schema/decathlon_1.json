@@ -1,0 +1,1 @@
+{"table_name": "decathlon_1", "column_list": [["year", "INT", "sample values:['1965', '1963', '1968']"], ["score", "VARCHAR(255)", "sample values:['8,244', '8,130', '8,319']"], ["athlete", "VARCHAR(255)", "sample values:['Manfred Bock ( FRG )', 'Mykhaylo Storozhenko ( URS )', 'Bruce Jenner ( USA )']"], ["place", "VARCHAR(255)", "sample values:['Eugene', 'Riga', 'Kiev']"]]}

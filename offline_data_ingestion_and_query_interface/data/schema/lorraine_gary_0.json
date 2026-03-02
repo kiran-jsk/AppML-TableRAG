@@ -1,0 +1,1 @@
+{"table_name": "lorraine_gary_0", "column_list": [["year", "INT", "sample values:['1987', '1979', '1976']"], ["title", "VARCHAR(255)", "sample values:['Jaws : The Revenge', 'Just You and Me , Kid', 'Zero to Sixty']"], ["role", "VARCHAR(255)", "sample values:['Ester Blake', 'Shirley', 'Hysterical Lady']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "air_raid_on_bari_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Ardito', 'Aube', 'Crista']"], ["type", "VARCHAR(255)", "sample values:['Fort ship', 'Schooner', 'Coaster']"], ["grt_or_displacement", "VARCHAR(255)", "sample values:['Unknown', '1,409 GRT', '1,050 GRT']"], ["status", "VARCHAR(255)", "sample values:['Damaged', 'Total loss', 'Sunk']"]]}

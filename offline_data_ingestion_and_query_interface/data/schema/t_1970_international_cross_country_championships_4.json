@@ -1,0 +1,1 @@
+{"table_name": "t_1970_international_cross_country_championships_4", "column_list": [["rank", "INT", "sample values:['1', '12', '3']"], ["country", "VARCHAR(255)", "sample values:['Northern Ireland', 'Canada', 'Scotland']"], ["team", "VARCHAR(255)", "sample values:['no sample values available']"], ["points", "INT", "sample values:['187', '424', '364']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "indian_idol_5_3", "column_list": [["name", "VARCHAR(255)", "sample values:['Meiyang Chang', 'Smita Adhikari', 'Amit Paul']"], ["hometown", "VARCHAR(255)", "sample values:['Mumbai', 'Dhanbad', 'Shillong']"], ["elimination", "VARCHAR(255)", "sample values:['3rd Runner-up', 'Eliminated 6th', 'Eliminated 3rd']"]]}

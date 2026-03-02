@@ -1,0 +1,1 @@
+{"table_name": "list_of_airports_in_manitoba_0", "column_list": [["community", "VARCHAR(255)", "sample values:['Brandon', 'Churchill', 'Brochet']"], ["airport_name", "VARCHAR(255)", "sample values:['Ashern Airport', 'Flin Flon/Bakers Narrows Water Aerodrome', 'Brochet Airport']"], ["tc_lid", "VARCHAR(255)", "sample values:['CJS7', 'CJE7', 'CJJ7']"]]}

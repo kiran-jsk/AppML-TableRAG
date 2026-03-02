@@ -1,0 +1,1 @@
+{"table_name": "adcc_submission_wrestling_world_championship_2", "column_list": [["year", "INT", "sample values:['2000', '2011', '2003']"], ["winner", "VARCHAR(255)", "sample values:['André Galvão ( 2/4 )', 'André Galvão ( 3/4 )', 'Braulio Estima ( 1/1 )']"], ["t_2nd_place", "VARCHAR(255)", "sample values:['Enson Inoue', 'Claudio Calasans', 'Robert Drysdale']"]]}

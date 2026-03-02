@@ -1,0 +1,1 @@
+{"table_name": "goya_award_for_best_spanish_language_foreign_film_0", "column_list": [["country", "VARCHAR(255)", "sample values:['Peru', 'Ecuador', 'Mexico']"], ["awards", "INT", "sample values:['18', '4', '2']"], ["nominations", "INT", "sample values:['7', '1', '18']"]]}

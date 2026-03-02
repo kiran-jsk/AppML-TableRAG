@@ -1,0 +1,1 @@
+{"table_name": "walter_payton_award_0", "column_list": [["year", "INT", "sample values:['2004', '2015', '2000']"], ["player", "VARCHAR(255)", "sample values:['Armanti Edwards ( 2 )', 'John Robertson', 'Jamaal Branch']"], ["school", "VARCHAR(255)", "sample values:['North Dakota State', 'Furman', 'Samford']"], ["position", "VARCHAR(255)", "sample values:['WR', 'QB', 'RB']"]]}

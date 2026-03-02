@@ -1,0 +1,1 @@
+{"table_name": "list_of_magazines_by_circulation_5", "column_list": [["rank", "INT", "sample values:['15', '2', '8']"], ["name", "VARCHAR(255)", "sample values:['Hello', 'Maxim', 'Elle']"], ["circulation", "INT", "sample values:['180', '220', '350']"], ["publisher", "VARCHAR(255)", "sample values:['Independent Media Sanoma Magazines', 'Condé Nast Publications', 'Tehnomir']"]]}

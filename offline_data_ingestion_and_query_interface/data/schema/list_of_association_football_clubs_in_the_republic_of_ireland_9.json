@@ -1,0 +1,1 @@
+{"table_name": "list_of_association_football_clubs_in_the_republic_of_ireland_9", "column_list": [["team", "VARCHAR(255)", "sample values:['Riverstown', 'Passage', 'Midleton']"], ["home_town_suburb", "VARCHAR(255)", "sample values:['Little Island , Cork', 'Carrigaline', 'Cork']"], ["home_ground", "VARCHAR(255)", "sample values:[\"O'Shea Park\", 'Leeds Park', 'The Cliff']"]]}

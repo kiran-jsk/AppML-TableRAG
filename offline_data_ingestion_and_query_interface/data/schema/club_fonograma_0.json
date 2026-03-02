@@ -1,0 +1,1 @@
+{"table_name": "club_fonograma_0", "column_list": [["order", "INT", "sample values:['10', '8', '3']"], ["artist", "VARCHAR(255)", "sample values:['El Guincho', 'Porter', 'Julieta Venegas']"], ["album", "VARCHAR(255)", "sample values:['Atemahawke', 'Triángulo de Amor Bizarro', 'Los Gandharvas']"], ["country", "VARCHAR(255)", "sample values:['Spain', 'Mexico', 'Chile']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "claudia_black_2", "column_list": [["year", "INT", "sample values:['2011', '2014', '2007']"], ["title", "VARCHAR(255)", "sample values:[\"Uncharted 3 : Drake 's Deception\", 'TERA : The Exiled Realm of Arborea', 'Diablo III : Reaper of Souls']"], ["role", "VARCHAR(255)", "sample values:['Whitney Chang', 'Artemis', 'Narrator']"]]}

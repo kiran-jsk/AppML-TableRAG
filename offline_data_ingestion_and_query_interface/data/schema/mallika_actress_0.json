@@ -1,0 +1,1 @@
+{"table_name": "mallika_actress_0", "column_list": [["year", "INT", "sample values:['2010', '2005', '2004']"], ["film", "VARCHAR(255)", "sample values:['Thotta', 'Kundakka Mandakka', 'Autograph']"], ["role", "VARCHAR(255)", "sample values:['Shanthi', 'Nurse', 'Mallika']"], ["language", "VARCHAR(255)", "sample values:['Tamil', 'Telugu', 'Kannada']"]]}

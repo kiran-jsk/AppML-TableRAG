@@ -1,0 +1,1 @@
+{"table_name": "list_of_atlantic_10_df2442b6", "column_list": [["school", "VARCHAR(255)", "sample values:['West Virginia', 'Charlotte', 'Rutgers']"], ["of_tournament_championships", "INT", "sample values:['9', '1', '0']"], ["last_tournament_championship", "FLOAT", "sample values:['1984.0', '1991.0', '2019.0']"]]}

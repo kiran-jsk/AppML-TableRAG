@@ -1,0 +1,1 @@
+{"table_name": "pioneer_football_league_4", "column_list": [["school", "VARCHAR(255)", "sample values:['Valparaiso', 'Dayton', 'Marist']"], ["football_stadium", "VARCHAR(255)", "sample values:['Welcome Stadium', 'Spec Martin Memorial Stadium', 'Bud and Jackie Sellick Bowl']"], ["capacity", "VARCHAR(255)", "sample values:['14,557', '5,000', '6,000']"]]}

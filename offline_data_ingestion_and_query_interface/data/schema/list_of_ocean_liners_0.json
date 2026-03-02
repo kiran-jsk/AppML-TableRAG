@@ -1,0 +1,1 @@
+{"table_name": "list_of_ocean_liners_0", "column_list": [["ship_name", "VARCHAR(255)", "sample values:['RMS Arlanza', 'SS Antilles', 'Asama Maru']"], ["year_launched", "INT", "sample values:['1919', '1902', '1911']"], ["fate", "VARCHAR(255)", "sample values:['Scrapped in 1979', 'Taken out of service in 1930 , fate unknown', 'Scrapped in 1935']"]]}

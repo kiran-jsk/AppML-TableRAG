@@ -1,0 +1,1 @@
+{"table_name": "t_1974_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Second baseman', 'Designated hitter', 'Third baseman']"], ["name", "VARCHAR(255)", "sample values:['Rich Dauer', 'Jim Gideon', 'Ken St. Pierre']"], ["school", "VARCHAR(255)", "sample values:['Indiana', 'Texas', 'Miami']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_united_states_naval_academy_alumni_26", "column_list": [["name", "VARCHAR(255)", "sample values:['Peter V. Schoeffel', 'John Ripley', 'David S. Bill III']"], ["class_year", "INT", "sample values:['1948', '1966', '1958']"], ["notability", "VARCHAR(255)", "sample values:['Rear Admiral ; troopship and submarine commander']"]]}

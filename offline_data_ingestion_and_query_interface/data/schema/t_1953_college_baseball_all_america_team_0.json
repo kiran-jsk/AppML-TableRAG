@@ -1,0 +1,1 @@
+{"table_name": "t_1953_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Third baseman', 'Catcher', 'Pitcher']"], ["name", "VARCHAR(255)", "sample values:['Bruce Haynam', 'B.B . Hopkins', 'Ed Simpson']"], ["school", "VARCHAR(255)", "sample values:['Stanford', 'CCNY', 'Tennessee']"]]}

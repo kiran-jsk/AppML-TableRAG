@@ -1,0 +1,1 @@
+{"table_name": "list_of_new_york_yankees_team_records_6", "column_list": [["statistic", "VARCHAR(255)", "sample values:['Triples', 'Runners left on base', 'Total bases']"], ["record", "VARCHAR(255)", "sample values:['2,703', '110', '1,258']"], ["season", "INT", "sample values:['1910', '1931', '1936']"]]}

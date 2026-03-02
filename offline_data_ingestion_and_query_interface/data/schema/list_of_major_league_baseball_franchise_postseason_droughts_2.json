@@ -1,0 +1,1 @@
+{"table_name": "list_of_major_league_baseball_franchise_postseason_droughts_2", "column_list": [["seasons", "INT", "sample values:['21', '36', '14']"], ["team", "VARCHAR(255)", "sample values:['Pittsburgh Pirates', 'Colorado Rockies', 'San Diego Padres']"], ["last_pennant", "VARCHAR(255)", "sample values:['2002', '2009', '1999']"]]}

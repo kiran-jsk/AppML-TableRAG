@@ -1,0 +1,1 @@
+{"table_name": "legislative_assembly_of_saskatchewan_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Larry Doke', 'Ken Francis', 'Danielle Chartier']"], ["party", "VARCHAR(255)", "sample values:['SK Party', 'NDP']"], ["riding", "VARCHAR(255)", "sample values:['Regina Lakeview', 'Cut Knife-Turtleford', 'Moosomin']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "ranked_lists_of_chilean_regions_28", "column_list": [["region", "VARCHAR(255)", "sample values:[\"O'Higgins\", 'Santiago', 'Aisén']"], ["at_least_one_computer_in_the_household", "VARCHAR(255)", "sample values:['48.8%', '42.9%', '54.0%']"], ["internet_access", "VARCHAR(255)", "sample values:['26.8%', '35.3%', '34.6%']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "eastern_kentucky_coalfield_1", "column_list": [["rank", "INT", "sample values:['5', '9', '10']"], ["city", "VARCHAR(255)", "sample values:['London', 'Morehead', 'Ashland']"], ["population_2016", "VARCHAR(255)", "sample values:['7,758', '4,043', '5,300']"], ["county", "VARCHAR(255)", "sample values:['Pike', 'Bell', 'Rowan']"]]}

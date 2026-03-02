@@ -1,0 +1,1 @@
+{"table_name": "wigan_warriors_0", "column_list": [["player_name", "VARCHAR(255)", "sample values:['Brian McTigue', 'Ken Gee', 'Ellery Hanley MBE']"], ["position_s", "VARCHAR(255)", "sample values:['Loose forward', 'Hooker', 'Fullback']"], ["profile", "VARCHAR(255)", "sample values:['Link']"]]}

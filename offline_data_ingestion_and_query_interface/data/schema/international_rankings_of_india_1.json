@@ -1,0 +1,1 @@
+{"table_name": "international_rankings_of_india_1", "column_list": [["field", "VARCHAR(255)", "sample values:['Cow Numbers , 281,700,000 cows', 'Goat Numbers , 125,700,000 goats', 'Chicken Population , output of 648,830,000']"], ["rank", "INT", "sample values:['1', '2', '5']"], ["date", "INT", "sample values:['2008', '2005', '2009']"]]}

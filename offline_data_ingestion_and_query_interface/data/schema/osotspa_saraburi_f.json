@@ -1,0 +1,1 @@
+{"table_name": "osotspa_saraburi_f", "column_list": [["location", "VARCHAR(255)", "sample values:['Pathum Wan , Bangkok', 'Samut Prakan', 'Bang Kapi , Bangkok']"], ["stadium", "VARCHAR(255)", "sample values:['Saraburi Stadium', 'Samut Prakarn SAT Stadium ( Keha Bang Phli )', 'Mahasarakham Province Stadium']"], ["year", "VARCHAR(255)", "sample values:['2009', '2018', '2014']"]]}

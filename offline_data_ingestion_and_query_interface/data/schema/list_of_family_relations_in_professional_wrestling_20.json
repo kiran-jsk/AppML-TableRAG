@@ -1,0 +1,1 @@
+{"table_name": "list_of_family_relations_in_professional_wrestling_20", "column_list": [["in_law", "VARCHAR(255)", "sample values:['Black Gordman', 'Ben Bassarab', 'Julie Hart']"], ["in_law_1", "VARCHAR(255)", "sample values:['Enrique Llanes', 'Michelle Billington', 'Sicodelico Sr']"], ["country", "VARCHAR(255)", "sample values:['Canada , Great Britain', 'Canada', 'Mexico']"]]}

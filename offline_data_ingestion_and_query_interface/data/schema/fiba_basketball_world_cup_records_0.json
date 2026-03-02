@@ -1,0 +1,1 @@
+{"table_name": "fiba_basketball_world_cup_records_0", "column_list": [["year", "INT", "sample values:['1970', '1982', '1974']"], ["player", "VARCHAR(255)", "sample values:['Ricardo Duarte', 'Shin Dong-pa', 'Oscar Schmidt']"], ["scoring_average", "FLOAT", "sample values:['23.0', '34.6', '20.1']"]]}

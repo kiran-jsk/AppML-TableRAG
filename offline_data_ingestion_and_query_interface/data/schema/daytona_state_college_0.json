@@ -1,0 +1,1 @@
+{"table_name": "daytona_state_college_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Richard Gibbs', 'Jamie Watson', 'Tiffany Chan']"], ["class_year", "FLOAT", "sample values:['2015.0', '2004.0', '1976.0']"], ["notability", "VARCHAR(255)", "sample values:['American film composer and music producer', 'Golfer and 2016 Olympian', 'former NFL player']"]]}

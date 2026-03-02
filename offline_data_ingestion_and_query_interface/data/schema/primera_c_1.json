@@ -1,0 +1,1 @@
+{"table_name": "primera_c_1", "column_list": [["club", "VARCHAR(255)", "sample values:['Estudiantes ( BA )', 'Racing III', 'Barracas Central']"], ["titles", "INT", "sample values:['3', '2', '5']"], ["years_won", "VARCHAR(255)", "sample values:['1952 , 1973 , 1987-88', '1944 , 1948 , 2009-10', '1932 , 1933 , 1936 , 1941']"]]}

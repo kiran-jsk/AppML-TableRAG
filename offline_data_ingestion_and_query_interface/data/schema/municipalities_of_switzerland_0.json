@@ -1,0 +1,1 @@
+{"table_name": "municipalities_of_switzerland_0", "column_list": [["rank", "INT", "sample values:['8', '5', '6']"], ["city", "VARCHAR(255)", "sample values:['Basel', 'St. Gallen', 'Lausanne']"], ["canton", "VARCHAR(255)", "sample values:['Basel-Stadt', 'Vaud', 'Ticino']"], ["pop", "VARCHAR(255)", "sample values:['51,635', '164,516', '73,505']"]]}

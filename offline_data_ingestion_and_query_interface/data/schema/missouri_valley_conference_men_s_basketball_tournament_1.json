@@ -1,0 +1,1 @@
+{"table_name": "missouri_valley_conference_men_s_basketball_tournament_1", "column_list": [["school", "VARCHAR(255)", "sample values:['Tulsa', 'Drake', 'Indiana State']"], ["of_tournament_championships", "INT", "sample values:['5', '1', '0']"], ["last_tournament_championship", "FLOAT", "sample values:['2018.0', '1996.0', '2013.0']"]]}

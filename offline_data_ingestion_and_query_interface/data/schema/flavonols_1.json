@@ -1,0 +1,1 @@
+{"table_name": "flavonols_1", "column_list": [["name", "VARCHAR(255)", "sample values:['Isoquercitin', 'Robinin', 'Azalein']"], ["aglycone", "VARCHAR(255)", "sample values:['Kaempferol', 'Rhamnetin', 'Kaempferide']"], ["t_3", "VARCHAR(255)", "sample values:['Glc', 'Rutinose', 'Rha']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "t_2003_afl_draft_4", "column_list": [["player", "VARCHAR(255)", "sample values:['Zac Beeck', 'Heath James', 'Daniel Gilmore']"], ["recruited_from", "VARCHAR(255)", "sample values:['Subiaco', 'Port Adelaide', 'Port Adelaide Magpies']"], ["club", "VARCHAR(255)", "sample values:['Kangaroos', 'Fremantle', 'Melbourne']"]]}

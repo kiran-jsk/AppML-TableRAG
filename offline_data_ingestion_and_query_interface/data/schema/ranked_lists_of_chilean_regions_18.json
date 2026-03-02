@@ -1,0 +1,1 @@
+{"table_name": "ranked_lists_of_chilean_regions_18", "column_list": [["region", "VARCHAR(255)", "sample values:['Coquimbo', 'Araucanía', 'Magallanes']"], ["men_years", "FLOAT", "sample values:['75.73', '76.92', '75.02']"], ["women_years", "FLOAT", "sample values:['80.89', '80.92', '81.42']"]]}

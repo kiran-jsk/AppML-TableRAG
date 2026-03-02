@@ -1,0 +1,1 @@
+{"table_name": "the_wrekin_transmitting_station_1", "column_list": [["frequency", "VARCHAR(255)", "sample values:['762.000 MHz', '698.000 MHz', '474.000 MHz']"], ["uhf", "VARCHAR(255)", "sample values:['53', '31', '27+']"], ["kw", "INT", "sample values:['1', '2']"], ["operator", "VARCHAR(255)", "sample values:['BBC ( Mux B )', 'Digital 3 & 4 ( Mux 2 )', 'Arqiva ( Mux D )']"]]}

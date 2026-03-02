@@ -1,0 +1,1 @@
+{"table_name": "nancy_lieberman_award_1", "column_list": [["school", "VARCHAR(255)", "sample values:['Notre Dame', 'Maryland', 'Baylor']"], ["winners", "INT", "sample values:['1', '8', '2']"], ["years", "VARCHAR(255)", "sample values:['2018 , 2019', '2006', '2011']"]]}

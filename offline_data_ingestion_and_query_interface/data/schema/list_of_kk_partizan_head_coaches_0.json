@@ -1,0 +1,1 @@
+{"table_name": "list_of_kk_partizan_head_coaches_0", "column_list": [["_", "VARCHAR(255)", "sample values:['11', '8', '9']"], ["name", "VARCHAR(255)", "sample values:['Svetislav Šaper', 'Borislav Džaković', 'Janoš Gerdov']"], ["nationality", "VARCHAR(255)", "sample values:['Yugoslavia']"], ["period", "VARCHAR(255)", "sample values:['1946-1948', '1963-1964', '1969-1971']"]]}

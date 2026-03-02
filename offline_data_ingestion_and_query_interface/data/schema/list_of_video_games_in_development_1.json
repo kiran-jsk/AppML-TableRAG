@@ -1,0 +1,1 @@
+{"table_name": "list_of_video_games_in_development_1", "column_list": [["title", "VARCHAR(255)", "sample values:['Bayonetta 3', 'Anonymous ; Code', 'Untitled Dragon Age game']"], ["platform_s", "VARCHAR(255)", "sample values:['Win , XBO', 'Unknown', 'Win , Mac , NS , PS4']"], ["genre_s", "VARCHAR(255)", "sample values:['Action-adventure', 'Unknown', 'Dungeon crawler']"]]}

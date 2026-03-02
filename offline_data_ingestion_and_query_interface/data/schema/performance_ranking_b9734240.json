@@ -1,0 +1,1 @@
+{"table_name": "performance_ranking_b9734240", "column_list": [["t_2010", "INT", "sample values:['11', '3', '5']"], ["university", "VARCHAR(255)", "sample values:['Georgia Institute of Technology', 'National University of Singapore', 'University of Cambridge']"], ["country", "VARCHAR(255)", "sample values:['Netherlands', 'Singapore', 'China']"]]}

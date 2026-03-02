@@ -1,0 +1,1 @@
+{"table_name": "double_association_football_22", "column_list": [["club", "VARCHAR(255)", "sample values:['Kedah', 'Singapore Lions', \"Johor Darul Ta'zim\"]"], ["number", "INT", "sample values:['1', '3', '2']"], ["seasons", "VARCHAR(255)", "sample values:['2012', '1991', '1988']"]]}

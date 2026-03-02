@@ -1,0 +1,1 @@
+{"table_name": "vancouver_whitecaps_fc_residency_3", "column_list": [["year", "INT", "sample values:['2011', '2013', '2012']"], ["player", "VARCHAR(255)", "sample values:['Camilo', 'Darren Mattocks', 'Kei Kamara']"], ["goals", "INT", "sample values:['8', '22', '14']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "svenska_cupen_women_0", "column_list": [["club", "VARCHAR(255)", "sample values:['Jitex BK', 'Linköpings FC', 'Sunnanå SK']"], ["winners", "INT", "sample values:['2', '3', '1']"], ["runners_up", "INT", "sample values:['2', '5', '1']"]]}

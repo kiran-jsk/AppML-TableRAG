@@ -1,0 +1,1 @@
+{"table_name": "t_1975_knockout_carnival_1", "column_list": [["name", "VARCHAR(255)", "sample values:['Peter Daniel', 'Greg Lethborg', 'David Morrison']"], ["age", "INT", "sample values:['29', '24', '25']"], ["position", "VARCHAR(255)", "sample values:['Wingman', 'Forward', 'Utility']"], ["club", "VARCHAR(255)", "sample values:['New Norfolk', 'North Launceston', 'Clarence']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "torneo_argentino_a_1", "column_list": [["team", "VARCHAR(255)", "sample values:['Guillermo Brown', 'Talleres ( C )', 'Huracán ( TA )']"], ["titles", "INT", "sample values:['2', '1']"], ["years_won", "VARCHAR(255)", "sample values:['2011-12', '2010-11', '1996-97']"]]}

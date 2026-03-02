@@ -1,0 +1,1 @@
+{"table_name": "thb_champions_league_0", "column_list": [["club", "VARCHAR(255)", "sample values:['DSA Antananarivo', 'Ecoredipharm', 'ASF Fianarantsoa']"], ["city", "VARCHAR(255)", "sample values:['Fianarantsoa', 'Toamasina', 'Miarinarivo']"], ["titles", "INT", "sample values:['7', '2', '4']"], ["last_title", "INT", "sample values:['2018', '1996', '1973']"]]}

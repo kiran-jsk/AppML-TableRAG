@@ -1,0 +1,1 @@
+{"table_name": "list_of_sports_films_14", "column_list": [["title", "VARCHAR(255)", "sample values:[\"It 's Not Cricket\", 'Playing Away', 'Meerabai Not Out']"], ["year", "INT", "sample values:['2001', '2005', '2009']"], ["genre", "VARCHAR(255)", "sample values:['Road movie', 'Comedy-horror', 'Action']"]]}

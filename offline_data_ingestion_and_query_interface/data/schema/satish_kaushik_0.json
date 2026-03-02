@@ -1,0 +1,1 @@
+{"table_name": "satish_kaushik_0", "column_list": [["year", "INT", "sample values:['1995', '1999', '2008']"], ["film", "VARCHAR(255)", "sample values:['Hamara Dil Aapke Paas Hai', 'Bumm Bumm Bole', 'Teree Sang']"], ["director", "VARCHAR(255)", "sample values:['Yes']"]]}

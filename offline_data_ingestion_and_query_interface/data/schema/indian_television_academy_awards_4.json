@@ -1,0 +1,1 @@
+{"table_name": "indian_television_academy_awards_4", "column_list": [["year", "INT", "sample values:['2008', '2004', '2006']"], ["anchor", "VARCHAR(255)", "sample values:['Salman Khan', 'Amitabh Bachchan', 'Rajeev Khandelwal']"], ["show", "VARCHAR(255)", "sample values:['Kaun Banega Crorepati', 'Bournvita Quiz Contest', 'Sacch Ka Saamna']"]]}

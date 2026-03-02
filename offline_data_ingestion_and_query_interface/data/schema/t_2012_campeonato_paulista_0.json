@@ -1,0 +1,1 @@
+{"table_name": "t_2012_campeonato_paulista_0", "column_list": [["club", "VARCHAR(255)", "sample values:['XV de Piracicaba', 'Corinthians', 'São Caetano']"], ["home_city", "VARCHAR(255)", "sample values:['Ribeirão Preto', 'Jundiaí', 'Piracicaba']"], ["t_2011_result", "VARCHAR(255)", "sample values:['14th', '4th', '16th']"]]}

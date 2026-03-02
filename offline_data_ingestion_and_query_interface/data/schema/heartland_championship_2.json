@@ -1,0 +1,1 @@
+{"table_name": "heartland_championship_2", "column_list": [["team", "VARCHAR(255)", "sample values:['Horowhenua-Kapiti', 'Poverty Bay', 'King Country']"], ["titles", "VARCHAR(255)", "sample values:['2', '4', '1']"], ["runners_up", "VARCHAR(255)", "sample values:['1', '2', '-']"], ["years", "VARCHAR(255)", "sample values:['2006 , 2007 , 2008 , 2011', '2018', '2013']"]]}

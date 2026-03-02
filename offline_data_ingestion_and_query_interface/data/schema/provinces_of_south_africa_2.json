@@ -1,0 +1,1 @@
+{"table_name": "provinces_of_south_africa_2", "column_list": [["province", "VARCHAR(255)", "sample values:['Homelands', 'Bophuthatswana ( 1977-1994 ) †', 'KwaNdebele ( 1981-1994 )']"], ["capital", "VARCHAR(255)", "sample values:['Umtata', 'Thohoyandou', 'Phuthaditjhaba']"], ["peak_population", "VARCHAR(255)", "sample values:['558,797', '404,246', '1,478,950']"]]}

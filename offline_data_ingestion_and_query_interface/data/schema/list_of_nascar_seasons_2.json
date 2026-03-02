@@ -1,0 +1,1 @@
+{"table_name": "list_of_nascar_seasons_2", "column_list": [["season", "INT", "sample values:['2001', '1997', '2002']"], ["races", "INT", "sample values:['24', '20', '26']"], ["drivers_champion", "VARCHAR(255)", "sample values:['Mike Skinner', 'Bobby Hamilton', 'Matt Crafton']"], ["manufacturers_champion", "VARCHAR(255)", "sample values:['Dodge', 'Toyota', 'Ford']"]]}

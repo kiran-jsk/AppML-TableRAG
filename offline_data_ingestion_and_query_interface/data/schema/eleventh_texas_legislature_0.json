@@ -1,0 +1,1 @@
+{"table_name": "eleventh_texas_legislature_0", "column_list": [["representative", "VARCHAR(255)", "sample values:['Thomas Reuben Bonner', 'John Thomas Brady', 'Nathaniel Macon Burford']"], ["district", "INT", "sample values:['59', '32', '40']"], ["county", "VARCHAR(255)", "sample values:['Trinity', 'Collin', 'Angelina']"]]}

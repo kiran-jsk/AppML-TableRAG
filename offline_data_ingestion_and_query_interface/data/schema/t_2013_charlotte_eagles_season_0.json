@@ -1,0 +1,1 @@
+{"table_name": "t_2013_charlotte_eagles_season_0", "column_list": [["no", "INT", "sample values:['14', '4', '21']"], ["position", "VARCHAR(255)", "sample values:['Forward', 'Defender', 'Goalkeeper']"], ["player", "VARCHAR(255)", "sample values:['Shaun Francis', 'Joseph Kabwe', 'Samuel Asante']"], ["nation", "VARCHAR(255)", "sample values:['Ghana', 'Zimbabwe', 'Jamaica']"]]}

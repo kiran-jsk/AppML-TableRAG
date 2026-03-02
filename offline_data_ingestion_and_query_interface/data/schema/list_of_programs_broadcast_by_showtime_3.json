@@ -1,0 +1,1 @@
+{"table_name": "list_of_programs_broadcast_by_showtime_3", "column_list": [["title", "VARCHAR(255)", "sample values:['Penn & Teller : Bullshit !', 'This American Life', 'Shangri-La']"], ["first_broadcast", "INT", "sample values:['2018', '2011', '2010']"], ["last_broadcast", "INT", "sample values:['2006', '2009', '2010']"]]}

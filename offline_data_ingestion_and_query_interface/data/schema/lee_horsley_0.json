@@ -1,0 +1,1 @@
+{"table_name": "lee_horsley_0", "column_list": [["year", "INT", "sample values:['2015', '2010', '2007']"], ["title", "VARCHAR(255)", "sample values:['The Sword and the Sorcerer', 'Nightmare Man', 'Unlawful Passage']"], ["role", "VARCHAR(255)", "sample values:['Joe Kenny', 'Ed', 'Ed Cody']"]]}

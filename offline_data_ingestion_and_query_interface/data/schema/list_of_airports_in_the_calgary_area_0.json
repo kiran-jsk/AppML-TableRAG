@@ -1,0 +1,1 @@
+{"table_name": "list_of_airports_in_the_calgary_area_0", "column_list": [["airport_name", "VARCHAR(255)", "sample values:['Airdrie Aerodrome', 'Calgary International Airport', 'Chestermere ( Kirkby Field ) Airport']"], ["icao_tc_lid_iata", "VARCHAR(255)", "sample values:['CFQ4', 'CFX2', 'CRS3']"], ["location", "VARCHAR(255)", "sample values:['De Winton', 'Cheadle', 'Calgary']"]]}

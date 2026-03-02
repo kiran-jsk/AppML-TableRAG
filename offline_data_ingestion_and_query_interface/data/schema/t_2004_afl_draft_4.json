@@ -1,0 +1,1 @@
+{"table_name": "t_2004_afl_draft_4", "column_list": [["player", "VARCHAR(255)", "sample values:['Nick Maxwell', 'Matthew Smith', 'Josh Thurgood']"], ["recruited_from", "VARCHAR(255)", "sample values:['NSW-ACT U18', 'East Fremantle Football Club', 'Hawthorn']"], ["club", "VARCHAR(255)", "sample values:['Geelong', 'Hawthorn', 'Collingwood']"]]}

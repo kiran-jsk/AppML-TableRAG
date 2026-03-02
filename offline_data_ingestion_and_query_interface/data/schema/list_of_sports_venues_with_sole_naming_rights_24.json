@@ -1,0 +1,1 @@
+{"table_name": "list_of_sports_venues_with_sole_naming_rights_24", "column_list": [["name", "VARCHAR(255)", "sample values:['Color Line Stadion', 'Sør Arena', 'Skagerak Arena']"], ["location", "VARCHAR(255)", "sample values:['Sandefjord', 'Ålesund', 'Molde']"], ["type", "VARCHAR(255)", "sample values:['Domed football stadium', 'Football stadium']"]]}

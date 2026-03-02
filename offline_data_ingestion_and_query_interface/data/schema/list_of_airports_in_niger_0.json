@@ -1,0 +1,1 @@
+{"table_name": "list_of_airports_in_niger_0", "column_list": [["city_served", "VARCHAR(255)", "sample values:['Maine-Soroa', 'Tahoua', 'Dirkou']"], ["icao", "VARCHAR(255)", "sample values:['DRRG', 'DRZL', 'DRRA']"], ["airport_name", "VARCHAR(255)", "sample values:['Diffa Airport', 'Goure Airport', 'Iferouane Airport']"]]}

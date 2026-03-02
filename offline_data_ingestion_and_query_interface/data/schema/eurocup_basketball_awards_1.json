@@ -1,0 +1,1 @@
+{"table_name": "eurocup_basketball_awards_1", "column_list": [["season", "VARCHAR(255)", "sample values:['2003-04', '2004-05', '2010-11']"], ["finals_mvp", "VARCHAR(255)", "sample values:['Richard Hendrix', 'Dejan Tomašević', 'Scottie Wilbekin']"], ["team", "VARCHAR(255)", "sample values:['UNICS Kazan', 'Real Madrid', 'Lietuvos Rytas']"]]}

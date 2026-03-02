@@ -1,0 +1,1 @@
+{"table_name": "vijayawada_lok_sabha_constituency_0", "column_list": [["year", "INT", "sample values:['2014', '1962', '1952']"], ["winner", "VARCHAR(255)", "sample values:['Rajagopal Lagadapati', 'Vadde Sobhanadreeswara Rao', 'Godey Murahari']"], ["party", "VARCHAR(255)", "sample values:['Indian National Congress ( I )', 'Indian National Congress', 'Independent']"]]}

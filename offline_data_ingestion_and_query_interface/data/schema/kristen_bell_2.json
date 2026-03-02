@@ -1,0 +1,1 @@
+{"table_name": "kristen_bell_2", "column_list": [["year", "INT", "sample values:['2013', '2014', '2007']"], ["title", "VARCHAR(255)", "sample values:['Kingdom Hearts III', 'Astro Boy : The Video Game', 'Disney Infinity 3.0']"], ["voice_role", "VARCHAR(255)", "sample values:['Lucy Stillman', 'Princess Anna', 'Cora']"]]}

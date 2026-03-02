@@ -1,0 +1,1 @@
+{"table_name": "israel_super_cup_0", "column_list": [["club", "VARCHAR(255)", "sample values:['Beitar Jerusalem', 'Maccabi Haifa', 'Hapoel Haifa']"], ["winners", "VARCHAR(255)", "sample values:['-', '2', '3']"], ["runner_up", "VARCHAR(255)", "sample values:['2', '-', '1']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "vietnam_film_festival_0", "column_list": [["festival", "VARCHAR(255)", "sample values:['10th Vietnam Film Festival', '14th Vietnam Film Festival', '6th Vietnam Film Festival']"], ["year", "INT", "sample values:['1975', '2009', '2004']"], ["host_city", "VARCHAR(255)", "sample values:['Hạ Long', 'Huế', 'Vinh']"]]}

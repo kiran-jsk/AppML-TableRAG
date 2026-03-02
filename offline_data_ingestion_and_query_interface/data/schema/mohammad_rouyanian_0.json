@@ -1,0 +1,1 @@
+{"table_name": "mohammad_rouyanian_0", "column_list": [["rank", "INT", "sample values:['12', '9', '16']"], ["player", "VARCHAR(255)", "sample values:['Roberto Sousa', 'Amir Abedzadeh', 'Karim Ansarifard']"], ["from", "VARCHAR(255)", "sample values:['Rah Ahan', 'Sepahan', 'Saipa']"], ["year", "INT", "sample values:['2011', '2013', '2012']"]]}

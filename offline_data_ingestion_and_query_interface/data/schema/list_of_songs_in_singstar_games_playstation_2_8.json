@@ -1,0 +1,1 @@
+{"table_name": "list_of_songs_in_singstar_games_playstation_2_8", "column_list": [["artist", "VARCHAR(255)", "sample values:['Blake Shelton', 'Brooks & Dunn', 'Johnny Cash']"], ["song_title", "VARCHAR(255)", "sample values:['Save a Horse ( Ride a Cowboy )', \"Love Do n't Live Here\", 'Redneck Woman']"], ["us", "VARCHAR(255)", "sample values:['Yes']"]]}

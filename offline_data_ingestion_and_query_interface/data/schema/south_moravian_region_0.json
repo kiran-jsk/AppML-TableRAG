@@ -1,0 +1,1 @@
+{"table_name": "south_moravian_region_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Blansko', 'Kyjov', 'Brno']"], ["population", "VARCHAR(255)", "sample values:['24,704', '20,883', '9,257']"], ["area_km", "INT", "sample values:['28', '45', '63']"], ["district", "VARCHAR(255)", "sample values:['Brno-City District', 'Znojmo District', 'Hodonín District']"]]}

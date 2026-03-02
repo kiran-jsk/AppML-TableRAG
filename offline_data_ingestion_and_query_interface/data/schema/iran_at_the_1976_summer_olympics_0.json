@@ -1,0 +1,1 @@
+{"table_name": "iran_at_the_1976_summer_olympics_0", "column_list": [["sport", "VARCHAR(255)", "sample values:['Weightlifting', 'Shooting', 'Cycling , Road']"], ["men", "INT", "sample values:['4', '2', '82']"], ["total", "INT", "sample values:['13', '6', '4']"]]}

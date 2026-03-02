@@ -1,0 +1,1 @@
+{"table_name": "list_of_female_boxers_15", "column_list": [["name", "VARCHAR(255)", "sample values:['Kara Ro', 'Bridgett Riley', 'Ria Ramnarine']"], ["nationality", "VARCHAR(255)", "sample values:['NED', 'Afghanistan', 'USA']"], ["style", "VARCHAR(255)", "sample values:['Boxing']"]]}

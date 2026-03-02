@@ -1,0 +1,1 @@
+{"table_name": "list_of_football_clubs_in_equatorial_guinea_0", "column_list": [["club", "VARCHAR(255)", "sample values:['Dragón', 'AD Mongomo', 'Águilas Verdes de Guadalupe']"], ["city", "VARCHAR(255)", "sample values:['Ebebiyín', 'Bata', 'Evinayong']"], ["province", "VARCHAR(255)", "sample values:['Litoral', 'Wele-Nzas', 'Kié-Ntem']"]]}

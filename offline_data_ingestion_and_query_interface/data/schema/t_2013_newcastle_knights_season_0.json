@@ -1,0 +1,1 @@
+{"table_name": "t_2013_newcastle_knights_season_0", "column_list": [["player_coach", "VARCHAR(255)", "sample values:['Anthony Quinn', 'Beau Scott', 'Mitchell Frei']"], ["previous_club", "VARCHAR(255)", "sample values:['Huddersfield Giants', 'St. George Illawarra Dragons', 'Brisbane Broncos']"], ["length", "INT", "sample values:['2016', '2015', '2014']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_islands_of_the_marshall_islands_1", "column_list": [["atoll_island", "VARCHAR(255)", "sample values:['Erikub Atoll', 'Ujelang Atoll', 'Nadikdik Atoll']"], ["chain", "VARCHAR(255)", "sample values:['Ratak', 'Ralik']"], ["area_km", "FLOAT", "sample values:['1.0', '6.0', '3.0']"], ["area_mi", "FLOAT", "sample values:['1.0', '0.22', '2.0']"]]}

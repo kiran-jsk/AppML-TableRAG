@@ -1,0 +1,1 @@
+{"table_name": "witney_carson_0", "column_list": [["season", "INT", "sample values:['21', '18', '27']"], ["partner", "VARCHAR(255)", "sample values:['Alfonso Ribeiro', 'Chris Mazdzer', 'Chris Soules']"], ["place", "VARCHAR(255)", "sample values:['12th', '3rd', '1st']"], ["average_score", "VARCHAR(255)", "sample values:['19.6*', '26.0', '23.5']"]]}

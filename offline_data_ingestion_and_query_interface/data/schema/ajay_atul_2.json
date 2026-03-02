@@ -1,0 +1,1 @@
+{"table_name": "ajay_atul_2", "column_list": [["sr", "INT", "sample values:['18', '19', '4']"], ["serial_track", "VARCHAR(255)", "sample values:['Hafta Band', 'Sony Marathi theme song', 'Lakh Lakh Chanderi']"], ["channel", "VARCHAR(255)", "sample values:['Star Pravah', 'ETV Marathi', 'DD Sahyadri']"]]}

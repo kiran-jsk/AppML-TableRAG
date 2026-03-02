@@ -1,0 +1,1 @@
+{"table_name": "indiana_hoosiers_men_s_basketball_4", "column_list": [["player", "VARCHAR(255)", "sample values:['Juwan Morgan', 'Don Schlundt', 'Archie Dees']"], ["years", "VARCHAR(255)", "sample values:['1955-1958', '2009-2013', '1970-1973']"], ["rebounds", "VARCHAR(255)", "sample values:['776', '1,091', '860']"]]}

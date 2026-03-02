@@ -1,0 +1,1 @@
+{"table_name": "t_4th_legislative_assembly_of_saskatchewan_0", "column_list": [["electoral_district", "VARCHAR(255)", "sample values:['Kerrobert', 'Cut Knife', 'Arm River']"], ["member", "VARCHAR(255)", "sample values:['William Richard Motherwell', 'John Richard Parish Taylor', 'Macbeth Malcolm']"], ["party", "VARCHAR(255)", "sample values:['Liberal']"]]}

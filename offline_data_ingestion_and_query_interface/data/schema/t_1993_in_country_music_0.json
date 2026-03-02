@@ -1,0 +1,1 @@
+{"table_name": "t_1993_in_country_music_0", "column_list": [["us", "INT", "sample values:['46', '19', '18']"], ["can", "INT", "sample values:['10', '13', '5']"], ["single", "VARCHAR(255)", "sample values:['Boom ! It Was Over', 'Can I Trust You with My Heart', 'Beer and Bones']"], ["artist", "VARCHAR(255)", "sample values:['Tracy Lawrence', 'Mark Collie', 'Larry Stewart']"]]}

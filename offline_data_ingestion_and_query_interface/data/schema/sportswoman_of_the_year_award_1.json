@@ -1,0 +1,1 @@
+{"table_name": "sportswoman_of_the_year_award_1", "column_list": [["year", "INT", "sample values:['2002', '2008', '2009']"], ["winner", "VARCHAR(255)", "sample values:['Jessica Mendoza', 'Cat Osterman', \"Katie O'Donnell\"]"], ["sport", "VARCHAR(255)", "sample values:['Basketball', 'Volleyball', 'Hockey']"]]}

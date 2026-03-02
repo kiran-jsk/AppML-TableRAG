@@ -1,0 +1,1 @@
+{"table_name": "iwf_world_weightlifter_of_the_year_1", "column_list": [["year", "INT", "sample values:['1996', '1994', '1998']"], ["winner", "VARCHAR(255)", "sample values:['Wang Mingjuan', 'Ding Meiyuan', 'Peng Liping']"], ["country", "VARCHAR(255)", "sample values:['Kazakhstan', 'South Korea', 'Thailand']"]]}

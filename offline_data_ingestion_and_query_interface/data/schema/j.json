@@ -1,0 +1,1 @@
+{"table_name": "j", "column_list": [["year", "INT", "sample values:['1985', '1983', '1989']"], ["title", "VARCHAR(255)", "sample values:['Narrow Margin', 'Wired', 'Why Me ?']"], ["role", "VARCHAR(255)", "sample values:['Principal Stoddard', 'Wing', 'Man in Bar']"]]}

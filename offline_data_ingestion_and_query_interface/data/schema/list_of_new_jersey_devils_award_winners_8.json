@@ -1,0 +1,1 @@
+{"table_name": "list_of_new_jersey_devils_award_winners_8", "column_list": [["individual", "VARCHAR(255)", "sample values:['John Vanbiesbrouck', 'Neal Broten', 'Mark Johnson']"], ["year_inducted", "INT", "sample values:['2004', '2013', '2011']"], ["years_with_franchise", "VARCHAR(255)", "sample values:['1996', '1995-1996', '1987-2015']"]]}

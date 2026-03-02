@@ -1,0 +1,1 @@
+{"table_name": "t_14th_legislative_assembly_of_british_columbia_0", "column_list": [["member", "VARCHAR(255)", "sample values:['William Roderick Ross', 'John Oliver', 'John Duncan MacLean']"], ["electoral_district", "VARCHAR(255)", "sample values:['Nanaimo', 'Cranbrook', 'Kamloops']"], ["party", "VARCHAR(255)", "sample values:['Liberal', 'Conservative', 'Independent']"]]}

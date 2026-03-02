@@ -1,0 +1,1 @@
+{"table_name": "t_2010_albirex_niigata_season_0", "column_list": [["no", "INT", "sample values:['3', '24', '22']"], ["pos", "VARCHAR(255)", "sample values:['GK', 'LB', 'RB']"], ["name", "VARCHAR(255)", "sample values:['Michael', 'Isao Homma', 'Cho Young-Cheol']"], ["ms", "INT", "sample values:['31', '24', '34']"]]}

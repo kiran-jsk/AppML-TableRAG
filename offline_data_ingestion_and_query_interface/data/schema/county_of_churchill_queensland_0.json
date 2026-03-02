@@ -1,0 +1,1 @@
+{"table_name": "county_of_churchill_queensland_0", "column_list": [["parish", "VARCHAR(255)", "sample values:['Forbes', 'Mutdapilly', 'Fassifern']"], ["lga", "VARCHAR(255)", "sample values:['Lockyer Valley', 'Scenic Rim', 'Ipswich']"], ["towns", "VARCHAR(255)", "sample values:['Forest Hill , Lawes', 'Laidley', 'Aratula , Kalbar']"]]}

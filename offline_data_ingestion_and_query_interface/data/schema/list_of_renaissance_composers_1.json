@@ -1,0 +1,1 @@
+{"table_name": "list_of_renaissance_composers_1", "column_list": [["name", "VARCHAR(255)", "sample values:['John Plummer', 'Walter Lambe', 'John Hothby Johannes Ottobi']"], ["born", "VARCHAR(255)", "sample values:['fl . c. 1390', 'c. 1445', 'c. 1410']"], ["died", "VARCHAR(255)", "sample values:['after c. 1410', '1500', 'after 1410']"]]}

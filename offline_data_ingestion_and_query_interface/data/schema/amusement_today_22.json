@@ -1,0 +1,1 @@
+{"table_name": "amusement_today_22", "column_list": [["times_hosting", "INT", "sample values:['3', '2', '1']"], ["park", "VARCHAR(255)", "sample values:['Schlitterbahn', 'Legoland California', 'SeaWorld San Diego']"], ["years", "VARCHAR(255)", "sample values:['2013', '2005', '2010']"]]}

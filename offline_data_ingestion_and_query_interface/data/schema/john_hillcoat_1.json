@@ -1,0 +1,1 @@
+{"table_name": "john_hillcoat_1", "column_list": [["year", "INT", "sample values:['1998', '1991', '1994']"], ["artist", "VARCHAR(255)", "sample values:['HIM', 'Bush', 'Einstürzende Neubauten']"], ["song", "VARCHAR(255)", "sample values:['Personal Holloway', 'O Baby', 'No Ordinary Morning']"]]}

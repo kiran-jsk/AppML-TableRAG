@@ -1,0 +1,1 @@
+{"table_name": "t_2009_a_championship_0", "column_list": [["team", "VARCHAR(255)", "sample values:['Galway United A', 'Drogheda United A', 'Dundalk A']"], ["base", "VARCHAR(255)", "sample values:['Ballybofey', 'Dundalk', 'Drogheda']"], ["stadium", "VARCHAR(255)", "sample values:['Leah Victoria Park', 'United Park', 'Finn Park']"]]}

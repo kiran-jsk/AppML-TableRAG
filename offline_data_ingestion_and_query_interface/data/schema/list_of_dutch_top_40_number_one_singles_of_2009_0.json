@@ -1,0 +1,1 @@
+{"table_name": "list_of_dutch_top_40_number_one_singles_of_2009_0", "column_list": [["position", "INT", "sample values:['1', '5', '3']"], ["nationality", "VARCHAR(255)", "sample values:['Suriname', 'United Kingdom', 'Netherlands']"], ["artist", "VARCHAR(255)", "sample values:['Milow', 'Robbie Williams', 'Lady Gaga']"], ["weeks_1", "INT", "sample values:['4', '10', '1']"]]}

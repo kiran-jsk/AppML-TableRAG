@@ -1,0 +1,1 @@
+{"table_name": "venues_of_the_2003_pan_american_games_0", "column_list": [["venue", "VARCHAR(255)", "sample values:['Combat Pavilion', 'Aquatics Center - Juan Pablo Duarte Olympic Center', 'Softball Stadium']"], ["sports", "VARCHAR(255)", "sample values:['Basque pelota', 'Basketball', 'Fencing Judo']"], ["capacity", "VARCHAR(255)", "sample values:['400', '9,000', '600']"]]}

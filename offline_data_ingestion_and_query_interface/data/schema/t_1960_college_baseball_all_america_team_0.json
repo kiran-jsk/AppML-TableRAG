@@ -1,0 +1,1 @@
+{"table_name": "t_1960_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Shortstop', 'Outfielder', 'Catcher']"], ["name", "VARCHAR(255)", "sample values:['Dick Soergel', 'Thomas Perdue', 'Alan Hall']"], ["school", "VARCHAR(255)", "sample values:['Oklahoma State', 'Mississippi', 'Oregon State']"]]}

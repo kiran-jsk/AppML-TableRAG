@@ -1,0 +1,1 @@
+{"table_name": "t_2010_s", "column_list": [["team", "VARCHAR(255)", "sample values:['Sengkang Punggol', 'Singapore Armed Forces', 'Young Lions']"], ["stadium", "VARCHAR(255)", "sample values:['Hougang Stadium', 'Tampines Stadium', 'Jurong East Stadium']"], ["capacity", "VARCHAR(255)", "sample values:['4,300', '4,000', '4,600']"]]}

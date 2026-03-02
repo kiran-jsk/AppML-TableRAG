@@ -1,0 +1,1 @@
+{"table_name": "chimborazo_province_0", "column_list": [["canton", "VARCHAR(255)", "sample values:['Alausí', 'Chunchi', 'Pallatanga']"], ["pop", "VARCHAR(255)", "sample values:['9,395', '35,210', '44,701']"], ["area_km", "VARCHAR(255)", "sample values:['460', '1,216', '163']"], ["seat_capital", "VARCHAR(255)", "sample values:['Riobamba', 'Penipe', 'Cajabamba']"]]}

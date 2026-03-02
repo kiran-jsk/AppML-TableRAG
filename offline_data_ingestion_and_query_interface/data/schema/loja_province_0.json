@@ -1,0 +1,1 @@
+{"table_name": "loja_province_0", "column_list": [["canton", "VARCHAR(255)", "sample values:['Loja', 'Gonzanamá', 'Paltas']"], ["pop", "VARCHAR(255)", "sample values:['7,465', '19,018', '12,716']"], ["area_km", "VARCHAR(255)", "sample values:['311', '634', '1,881']"], ["seat_capital", "VARCHAR(255)", "sample values:['Loja', 'Alamor', 'Catamayo']"]]}

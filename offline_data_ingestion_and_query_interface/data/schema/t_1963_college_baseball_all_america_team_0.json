@@ -1,0 +1,1 @@
+{"table_name": "t_1963_college_baseball_all_america_team_0", "column_list": [["position", "VARCHAR(255)", "sample values:['Third baseman', 'Outfielder', 'First baseman']"], ["name", "VARCHAR(255)", "sample values:['Jeff Torborg', 'Butch Thompson', 'Mike Augustine']"], ["school", "VARCHAR(255)", "sample values:['Florida State', 'Texas', 'Richmond']"]]}

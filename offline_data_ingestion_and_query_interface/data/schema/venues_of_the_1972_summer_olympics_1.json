@@ -1,0 +1,1 @@
+{"table_name": "venues_of_the_1972_summer_olympics_1", "column_list": [["venue", "VARCHAR(255)", "sample values:['Messegelände , Judo- und Ringerhalle', 'Basketballhalle', 'Regattastrecke Oberschleißheim']"], ["sports", "VARCHAR(255)", "sample values:['Archery', 'Fencing ( final )', 'Weightlifting']"], ["capacity", "VARCHAR(255)", "sample values:['3,200', '978', '6,635']"]]}

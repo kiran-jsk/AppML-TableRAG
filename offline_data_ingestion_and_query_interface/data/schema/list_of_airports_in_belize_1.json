@@ -1,0 +1,1 @@
+{"table_name": "list_of_airports_in_belize_1", "column_list": [["location_served", "VARCHAR(255)", "sample values:['Northern Caye', 'Kanantanik', 'Cisco Heliport']"], ["district", "VARCHAR(255)", "sample values:['CY', 'OW', 'BZ']"], ["aerodrome_name", "VARCHAR(255)", "sample values:['Northern Two Cayes Airstrip', 'Cisco Farm Airstrip', 'Black Bird Caye']"]]}

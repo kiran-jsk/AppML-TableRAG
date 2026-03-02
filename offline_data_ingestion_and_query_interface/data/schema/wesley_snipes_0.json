@@ -1,0 +1,1 @@
+{"table_name": "wesley_snipes_0", "column_list": [["year", "INT", "sample values:['1987', '1990', '1986']"], ["title", "VARCHAR(255)", "sample values:['Boiling Point', 'Waiting to Exhale', 'Rising Sun']"], ["role", "VARCHAR(255)", "sample values:['Nino Brown', 'Pete Nessip', 'Jimmy Mercer']"]]}

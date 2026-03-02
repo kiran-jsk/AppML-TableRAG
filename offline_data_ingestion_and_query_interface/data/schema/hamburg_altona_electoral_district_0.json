@@ -1,0 +1,1 @@
+{"table_name": "hamburg_altona_electoral_district_0", "column_list": [["year", "INT", "sample values:['1949', '2005', '1972']"], ["name", "VARCHAR(255)", "sample values:['Olaf Scholz', 'Marliese Dobberthien', 'Hugo Scharnberg']"], ["party", "VARCHAR(255)", "sample values:['CDU', 'SPD']"], ["first_vote", "VARCHAR(255)", "sample values:['55.3%', '40.5%', '45.9%']"]]}

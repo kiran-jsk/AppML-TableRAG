@@ -1,0 +1,1 @@
+{"table_name": "t_2007_in_australian_television_1", "column_list": [["program", "VARCHAR(255)", "sample values:['The Spooky Sisters', '/ Dinosapien', 'Monster Warriors']"], ["channel", "VARCHAR(255)", "sample values:['ABC TV', 'ABC2', 'ABC 2']"], ["debut_date", "VARCHAR(255)", "sample values:['20 May', '27 March', '17 September']"]]}

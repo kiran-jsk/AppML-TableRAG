@@ -1,0 +1,1 @@
+{"table_name": "list_of_oldest_buildings_in_canada_7", "column_list": [["building", "VARCHAR(255)", "sample values:[\"Meyer 's Mill\", 'Park House Museum', 'Fairfield House']"], ["built", "VARCHAR(255)", "sample values:['1794', '1792', '1791 ( rear portion is from 1787 )']"], ["city", "VARCHAR(255)", "sample values:['Williamstown , Ontario', 'Belleville', 'Amherstburg']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "list_of_institutions_of_higher_education_in_uttar_pradesh_0", "column_list": [["university", "VARCHAR(255)", "sample values:['IFTM University', 'GLA University', 'Noida International University']"], ["location", "VARCHAR(255)", "sample values:['Lucknow', 'Gajraula', 'Mathura']"], ["established", "INT", "sample values:['2004', '2012', '2011']"]]}

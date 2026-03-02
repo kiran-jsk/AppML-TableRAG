@@ -1,0 +1,1 @@
+{"table_name": "aidan_turner_1", "column_list": [["year", "VARCHAR(255)", "sample values:['2015-2019', '2007', '2015']"], ["title", "VARCHAR(255)", "sample values:['Leonardo', 'Resonance', 'Being Human']"], ["role", "VARCHAR(255)", "sample values:['John Mitchell', 'Ruairí McGowan', 'TT']"], ["notes", "VARCHAR(255)", "sample values:['TV mini series', 'Lead role', 'TV movie']"]]}

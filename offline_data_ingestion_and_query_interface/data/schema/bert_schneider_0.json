@@ -1,0 +1,1 @@
+{"table_name": "bert_schneider_0", "column_list": [["year", "VARCHAR(255)", "sample values:['1977', '1972', '1966-1968']"], ["title", "VARCHAR(255)", "sample values:['The Monkees', 'Tracks', 'Hearts and Minds']"], ["genre", "VARCHAR(255)", "sample values:['documentary film', 'drama film', 'road film']"]]}

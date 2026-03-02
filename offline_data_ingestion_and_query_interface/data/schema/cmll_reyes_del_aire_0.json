@@ -1,0 +1,1 @@
+{"table_name": "cmll_reyes_del_aire_0", "column_list": [["name", "VARCHAR(255)", "sample values:['Mr. Águila', 'El Felino', 'Fuego / Flash']"], ["tournaments", "INT", "sample values:['2', '1', '5']"], ["year_s", "VARCHAR(255)", "sample values:['2009', '2014 Puebla', '2007 # 2']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "historic_house_trust_0", "column_list": [["landmark_name", "VARCHAR(255)", "sample values:['Gracie Mansion', 'Lewis H. Latimer House', \"Merchant 's House Museum\"]"], ["built", "INT", "sample values:['1758', '1784', '1838']"], ["borough", "VARCHAR(255)", "sample values:['no sample values available']"]]}

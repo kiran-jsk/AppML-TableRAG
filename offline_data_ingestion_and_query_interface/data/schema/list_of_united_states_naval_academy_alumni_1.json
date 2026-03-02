@@ -1,0 +1,1 @@
+{"table_name": "list_of_united_states_naval_academy_alumni_1", "column_list": [["name", "VARCHAR(255)", "sample values:['Jim Lovell', 'James Irwin', 'William Anders']"], ["class_year", "INT", "sample values:['1952', '1945', '1981']"], ["notability", "VARCHAR(255)", "sample values:['no sample values available']"]]}

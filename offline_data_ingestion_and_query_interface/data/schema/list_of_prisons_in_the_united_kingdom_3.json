@@ -1,0 +1,1 @@
+{"table_name": "list_of_prisons_in_the_united_kingdom_3", "column_list": [["name", "VARCHAR(255)", "sample values:['Edinburgh', 'Addiewell', 'Polmont']"], ["location", "VARCHAR(255)", "sample values:['Edinburgh', 'Addiewell', 'Inverness']"], ["council_area", "VARCHAR(255)", "sample values:['North Lanarkshire', 'Stirling', 'Glasgow']"]]}

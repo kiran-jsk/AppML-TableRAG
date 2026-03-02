@@ -1,0 +1,1 @@
+{"table_name": "list_of_lakes_in_new_zealand_2", "column_list": [["lake", "VARCHAR(255)", "sample values:['Lake Okaihau', 'Lake Paekawau', 'Lake Kereta']"], ["location", "VARCHAR(255)", "sample values:['Auckland Region']"], ["notes", "VARCHAR(255)", "sample values:['Reservoir in southern Waitakere Ranges', 'On Awhitu Peninsula', 'North of Muriwai Beach']"]]}

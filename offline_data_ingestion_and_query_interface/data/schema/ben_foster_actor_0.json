@@ -1,0 +1,1 @@
+{"table_name": "ben_foster_actor_0", "column_list": [["year", "INT", "sample values:['2005', '2003', '1996']"], ["title", "VARCHAR(255)", "sample values:['Kounterfeit', 'The Laramie Project', 'The Punisher']"], ["role", "VARCHAR(255)", "sample values:['Big Q', 'The Stranger', 'Aaron Kreifels']"]]}

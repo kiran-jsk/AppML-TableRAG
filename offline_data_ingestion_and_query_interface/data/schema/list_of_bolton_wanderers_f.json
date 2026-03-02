@@ -1,0 +1,1 @@
+{"table_name": "list_of_bolton_wanderers_f", "column_list": [["name", "VARCHAR(255)", "sample values:['Eddie Hopkinson', 'Stuart Holden', 'Radhi Jaïdi']"], ["nationality", "VARCHAR(255)", "sample values:['Slovakia', 'Nigeria', 'Denmark']"], ["world_cup", "VARCHAR(255)", "sample values:['2010', '1954', '2010 2014']"]]}

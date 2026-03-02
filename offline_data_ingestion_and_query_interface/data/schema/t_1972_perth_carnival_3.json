@@ -1,0 +1,1 @@
+{"table_name": "t_1972_perth_carnival_3", "column_list": [["name", "VARCHAR(255)", "sample values:['Jim Leitch', 'Kerry Doran', 'Mike Booth']"], ["age", "INT", "sample values:['25', '23', '19']"], ["position", "VARCHAR(255)", "sample values:['Ruckman', 'Wingman', 'Ruck-rover']"], ["club", "VARCHAR(255)", "sample values:['Hobart', 'Scottsdale', 'Cooee']"]]}

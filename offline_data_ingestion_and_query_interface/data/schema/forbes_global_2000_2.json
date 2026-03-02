@@ -1,0 +1,1 @@
+{"table_name": "forbes_global_2000_2", "column_list": [["rank", "INT", "sample values:['8', '17', '18']"], ["country", "VARCHAR(255)", "sample values:['Canada ( Excluding Québec )', 'Sweden', 'South Korea']"], ["companies", "VARCHAR(255)", "sample values:['35*', '20', '535****']"]]}

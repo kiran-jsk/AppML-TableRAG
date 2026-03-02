@@ -1,0 +1,1 @@
+{"table_name": "nico_mirallegro_1", "column_list": [["year", "VARCHAR(255)", "sample values:['2014', '2013', '2012']"], ["title", "VARCHAR(255)", "sample values:['Hollyoaks', 'Doctors', 'Moving On']"], ["role", "VARCHAR(255)", "sample values:[\"Johnjo O'Shea\", 'Finn Nelson', 'Franz']"], ["notes", "VARCHAR(255)", "sample values:['3-part drama', 'Series 1-3', '7 episodes']"]]}

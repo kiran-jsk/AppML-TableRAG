@@ -1,0 +1,1 @@
+{"table_name": "jonathan_edwards_musician_0", "column_list": [["year", "INT", "sample values:['2011', '2009', '1985']"], ["title", "VARCHAR(255)", "sample values:[\"Tomorrow 's Child\", \"Rockin ' Chair\", 'Lucky Day']"], ["label", "VARCHAR(255)", "sample values:['American Melody', 'Rising Records', 'Warner Bros']"]]}

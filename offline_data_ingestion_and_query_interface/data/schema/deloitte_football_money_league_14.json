@@ -1,0 +1,1 @@
+{"table_name": "deloitte_football_money_league_14", "column_list": [["rank", "INT", "sample values:['16', '7', '11']"], ["club", "VARCHAR(255)", "sample values:['Bayern Munich', 'Lyon', 'Real Madrid']"], ["revenue_million", "FLOAT", "sample values:['176.0', '251.2', '86.9']"], ["country", "VARCHAR(255)", "sample values:['Italy', 'Portugal', 'Spain']"]]}

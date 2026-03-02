@@ -1,0 +1,1 @@
+{"table_name": "freddie_highmore_0", "column_list": [["year", "INT", "sample values:['2007', '2004', '2010']"], ["title", "VARCHAR(255)", "sample values:['Arthur and the Invisibles', 'The Art of Getting By', \"A Fox 's Tale\"]"], ["role", "VARCHAR(255)", "sample values:['Pantalaimon', 'Justin', 'Evan Taylor/August Rush']"]]}

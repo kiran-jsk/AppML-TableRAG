@@ -1,0 +1,1 @@
+{"table_name": "list_of_category_5_atlantic_hurricanes_1", "column_list": [["name", "VARCHAR(255)", "sample values:['Okeechobee', 'Cuba-Brownsville', 'Allen']"], ["year", "INT", "sample values:['1977', '1924', '1961']"], ["major_category_5", "VARCHAR(255)", "sample values:['Nicaragua', 'The Bahamas', 'Cuba']"]]}

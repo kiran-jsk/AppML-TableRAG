@@ -1,0 +1,1 @@
+{"table_name": "ridge_hill_transmitting_station_0", "column_list": [["frequency", "VARCHAR(255)", "sample values:['93.0 MHz', '88.6 MHz', '94.7 MHz']"], ["kw", "VARCHAR(255)", "sample values:['0.9 ( H ) 3.9 ( V )', '0.8', '10']"], ["service", "VARCHAR(255)", "sample values:['BBC Radio 4', 'BBC Radio 1', 'BBC Radio 3']"]]}

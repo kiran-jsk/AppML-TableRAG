@@ -1,0 +1,1 @@
+{"table_name": "nikki_blonsky_0", "column_list": [["year", "INT", "sample values:['2011', '2013', '2017']"], ["title", "VARCHAR(255)", "sample values:['Harold', 'Hairspray', 'Pup Star']"], ["role", "VARCHAR(255)", "sample values:['Sheila Nussbaum', 'Therese', 'Lady Paw Paw']"]]}

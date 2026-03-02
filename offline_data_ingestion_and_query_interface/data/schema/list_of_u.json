@@ -1,0 +1,1 @@
+{"table_name": "list_of_u", "column_list": [["rank", "INT", "sample values:['7', '2', '9']"], ["municipality", "VARCHAR(255)", "sample values:['Norwood', 'Fort Lee', 'Closter']"], ["county", "VARCHAR(255)", "sample values:['Bergen County']"], ["state", "VARCHAR(255)", "sample values:['New Jersey']"], ["percentage", "VARCHAR(255)", "sample values:['20.1%', '17.8%', '25.7%']"]]}

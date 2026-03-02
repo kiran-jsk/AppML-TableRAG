@@ -1,0 +1,1 @@
+{"table_name": "list_of_somali_cities_by_population_0", "column_list": [["rank", "INT", "sample values:['3', '16', '17']"], ["city", "VARCHAR(255)", "sample values:['Burco', 'Galkaio', 'Buurhakaba']"], ["region", "VARCHAR(255)", "sample values:['Galguduud', 'Bay', 'Sool']"], ["population", "VARCHAR(255)", "sample values:['70,033', '220,666', '900,000']"]]}

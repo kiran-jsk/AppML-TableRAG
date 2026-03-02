@@ -1,0 +1,1 @@
+{"table_name": "ticad_delegations_3", "column_list": [["nation_organization", "VARCHAR(255)", "sample values:['United Nations', 'Angola', 'United Nations World Food Programme']"], ["delegate", "VARCHAR(255)", "sample values:['Comlan Mally', 'Wangari Maathai', 'Asha-Rose Migiro']"], ["office", "VARCHAR(255)", "sample values:['Vice President', 'Finance Minister', 'President']"]]}

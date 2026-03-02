@@ -1,0 +1,1 @@
+{"table_name": "list_of_islands_of_michigan_4", "column_list": [["island", "VARCHAR(255)", "sample values:['Elizabeth Park', 'Sturgeons Bar', 'Fox Island']"], ["municipality", "VARCHAR(255)", "sample values:['Grosse Ile Township', 'Detroit', 'Ecorse']"], ["county", "VARCHAR(255)", "sample values:['Wayne']"]]}

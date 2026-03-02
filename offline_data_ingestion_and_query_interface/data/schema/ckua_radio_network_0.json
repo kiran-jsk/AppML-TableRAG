@@ -1,0 +1,1 @@
+{"table_name": "ckua_radio_network_0", "column_list": [["city_of_licence", "VARCHAR(255)", "sample values:['Banff / Canmore', 'Drumheller / Hanna', 'Medicine Hat']"], ["frequency", "VARCHAR(255)", "sample values:['00 97.5 FM', '0 100.9 FM', '00 97.3 FM']"], ["callsign", "VARCHAR(255)", "sample values:['CKUA-FM-7', 'CKUA-FM-4', 'CKUA-FM-3']"]]}

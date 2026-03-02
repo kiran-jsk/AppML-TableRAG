@@ -1,0 +1,1 @@
+{"table_name": "jamie_chung_0", "column_list": [["year", "INT", "sample values:['2009', '2015', '2016']"], ["title", "VARCHAR(255)", "sample values:['Rudderless', 'The Man with the Iron Fists', 'Dragonball Evolution']"], ["role", "VARCHAR(255)", "sample values:['Lauren', 'Kerstin', 'Eden']"]]}

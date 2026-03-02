@@ -1,0 +1,1 @@
+{"table_name": "list_of_toronto_maple_leafs_award_winners_2", "column_list": [["player", "VARCHAR(255)", "sample values:['Sergei Berezin', 'Dan Daoust', 'Wendel Clark']"], ["position", "VARCHAR(255)", "sample values:['Goaltender', 'Forward', 'Defence']"], ["season", "VARCHAR(255)", "sample values:['2008-09', '2016-17', '1982-83']"]]}

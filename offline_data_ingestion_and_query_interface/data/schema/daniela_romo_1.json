@@ -1,0 +1,1 @@
+{"table_name": "daniela_romo_1", "column_list": [["year", "VARCHAR(255)", "sample values:['2008', '1980', '1995']"], ["title", "VARCHAR(255)", "sample values:['Triunfo del amor', 'La Tempestad', 'Sortilegio']"], ["role", "VARCHAR(255)", "sample values:['Doña Juana Arellano Viuda de Manrique', 'Estrella', 'Alejandra']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "wta_tour_records_1", "column_list": [["unnamed_0", "INT", "sample values:['6', '2', '8']"], ["player", "VARCHAR(255)", "sample values:['Svetlana Kuznetsova', 'Petra Kvitová', 'Venus Williams']"], ["prize_money", "VARCHAR(255)", "sample values:['$ 21,626,089', '$ 29,526,500', '$ 24,442,340']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "channing_tatum_0", "column_list": [["year", "INT", "sample values:['2011', '2009', '2005']"], ["title", "VARCHAR(255)", "sample values:['Coach Carter', 'Dear John', 'The Eagle']"], ["role", "VARCHAR(255)", "sample values:['John Tyree', 'Tyler Gage', 'Marcus Flavius Aquila']"]]}

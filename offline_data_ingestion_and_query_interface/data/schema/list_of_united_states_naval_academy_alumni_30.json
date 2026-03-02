@@ -1,0 +1,1 @@
+{"table_name": "list_of_united_states_naval_academy_alumni_30", "column_list": [["name", "VARCHAR(255)", "sample values:['Alan Hale', 'Hyman G. Rickover', 'Oliver Shallenberger']"], ["class_year", "INT", "sample values:['1912', '1940', '1878']"], ["notability", "VARCHAR(255)", "sample values:['Astronomer and discoverer of Comet Hale-Bopp in 1995']"]]}

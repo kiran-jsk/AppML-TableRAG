@@ -1,0 +1,1 @@
+{"table_name": "freddie_roach_boxing_0", "column_list": [["nationality", "VARCHAR(255)", "sample values:['Nigeria', 'China', 'Armenia']"], ["name", "VARCHAR(255)", "sample values:['Juan Lazcano', 'Jean Pascal', 'Vanes Martirosyan']"], ["weight_class", "VARCHAR(255)", "sample values:['Middleweight', 'Jr Welterweight', 'Cruiserweight']"]]}

@@ -1,0 +1,1 @@
+{"table_name": "listed_buildings_in_blackpool_0", "column_list": [["name_and_location", "VARCHAR(255)", "sample values:['no sample values available']"], ["grade", "VARCHAR(255)", "sample values:['II', 'I', 'II*']"], ["date", "VARCHAR(255)", "sample values:['1857', '1893-1894', '1866-67']"], ["description", "VARCHAR(255)", "sample values:['no sample values available']"]]}

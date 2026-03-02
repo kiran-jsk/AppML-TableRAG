@@ -1,0 +1,1 @@
+{"table_name": "laurence_fox_1", "column_list": [["year", "VARCHAR(255)", "sample values:['2015', '2008', '2019']"], ["title", "VARCHAR(255)", "sample values:['A Room with a View', 'Island at War', 'Bear Grylls : Mission Survive']"], ["role", "VARCHAR(255)", "sample values:['Lord Palmerston', 'D.S . James Hathaway', 'Townsfolk']"]]}

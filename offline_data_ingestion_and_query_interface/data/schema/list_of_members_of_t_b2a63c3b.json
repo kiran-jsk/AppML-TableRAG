@@ -1,0 +1,1 @@
+{"table_name": "list_of_members_of_t_b2a63c3b", "column_list": [["fraction", "VARCHAR(255)", "sample values:['CSP', 'SP', 'PFF']"], ["name", "VARCHAR(255)", "sample values:['Denis Barth', 'Heinz Keul', 'Marlene Bongartz-Kaut']"], ["function", "VARCHAR(255)", "sample values:['Member of the European Parliament', 'Federal Representative', 'Member of the Walloon Parliament']"]]}

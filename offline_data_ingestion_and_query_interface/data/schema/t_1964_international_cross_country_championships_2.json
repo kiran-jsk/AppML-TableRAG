@@ -1,0 +1,1 @@
+{"table_name": "t_1964_international_cross_country_championships_2", "column_list": [["rank", "INT", "sample values:['6', '2', '8']"], ["country", "VARCHAR(255)", "sample values:['England', 'Morocco', 'Wales']"], ["team", "VARCHAR(255)", "sample values:['no sample values available']"], ["points", "INT", "sample values:['155', '283', '236']"]]}

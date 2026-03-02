@@ -1,0 +1,1 @@
+{"table_name": "double_association_football_64", "column_list": [["club", "VARCHAR(255)", "sample values:['NPA Anchors', 'Junior Professional', 'LPRC Oilers']"], ["number", "INT", "sample values:['1', '2', '3']"], ["seasons", "VARCHAR(255)", "sample values:['1987 , 1997 , 1998', '1974 , 1986 , 1995', '1996']"]]}
